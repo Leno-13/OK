@@ -60,6 +60,10 @@
     #include <time.h>
     #include <omp.h>
 
+    #ifdef _OPENMP
+    #include <omp.h>
+    #endif
+
     #define NMAX 20
     #define BUFSIZE 1024
     #define PENALTY 1e6L
@@ -163,7 +167,7 @@
           if (w>g) w = g;
           while (w-s>2.91e-16*(fabs(s)+fabs(w))+eps)
            {
-             if (floor(w+10e-5)<s-10e-5) return PENALTY;  // przedział nie zawiera liczby całkowitej
+             //if (floor(w+10e-5)<s-10e-5) return PENALTY;  // przedział nie zawiera liczby całkowitej
              L1 = 0; g = 1.0; t = 0.5*(s+w);
              for (i=1;i<=n;i++)
               {
@@ -183,8 +187,8 @@
           } // while
           u = 0.5*(s+w); x[k] = u;
           long double diff = u - round(u);
-          energy += diff * diff;
-    	  if  (!(( ceil(u) - u  < 10e-5 ) || ( u - floor(u) < 10e-5 ))) { return 0; };
+          energy += fabsl(diff);
+    	  //if  (!(( ceil(u) - u  < 10e-5 ) || ( u - floor(u) < 10e-5 ))) { return 0; };
         }
       } 
       return energy;

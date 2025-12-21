@@ -30,8 +30,8 @@ struct Graph {
         int bitcount = 0;
         unsigned char chunk = 0; 
 
-        for (int i = 0; i < n; i++){
-            for (int j = i + 1; j < n; j++){
+        for (int i = 1; i < n; i++){
+            for (int j = 0; j < i; j++){
                 chunk = chunk << 1;
                 if(A[i][j]){
                     chunk |= 1;
@@ -47,7 +47,7 @@ struct Graph {
         }
 
         if (bitcount > 0) {
-            chunk <<= (6 - bitcount);
+            chunk = chunk << (6 - bitcount);
             g6.push_back(char(chunk + 63));
         }
 
@@ -71,9 +71,6 @@ struct Graph {
         buffer[sizeof(buffer)-1] = '\0';
 
         long double e = eigensymmatrix(buffer);
-        if(e == 0.0L){
-            return 1e9;
-        }
 
         return (double)e;
     }
@@ -122,7 +119,7 @@ Graph SA(int n=15, int target_e=87){
 
     Graph curr = G;
     Graph best = curr;
-    double T = 10000.0;
+    double T = 1.0;
     double decay = 0.995;
     double E = curr.score();
     double E_next;
@@ -160,8 +157,8 @@ void save(const Graph &g, double energy, int id){
 int main(){
     srand(time(NULL));
 
-    int n=15;
-    int e = 87;
+    int n=6;
+    int e = 12;
     const int  run = 1000;
 
     for (int r = 1; r <= run; r++){
