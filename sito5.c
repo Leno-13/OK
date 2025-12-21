@@ -59,6 +59,7 @@
     #include <math.h>
     #include <time.h>
     #include <omp.h>
+
     #define NMAX 20
     #define BUFSIZE 1024
     #define PENALTY 1e6L
@@ -69,7 +70,7 @@
     @param BUFOR - łańcuch tekstowy kodujący graf w formacie graph6 
     @return energy
     */
-    int eigensymmatrix(char * BUFOR)
+    long double eigensymmatrix(char * BUFOR)
     {
       int i,j,k,k3,k4,L,L1,z;
       long double /* lambda, */ eps,g,h,ma,mn,norm,s,t,u,w;
@@ -188,14 +189,13 @@
       } 
       return energy;
     }
-     
     /** 
     @brief Main function: 
     * <a href="https://en.cppreference.com/w/cpp/language/main_function">main()</a> 
     @param argc
     @param argv
     @return <a href="https://en.cppreference.com/w/c/program/EXIT_status">EXIT_SUCCESS or EXIT_FAILURE</a>
-    */
+    
     int main(int argc, char *argv[])
     {
      
@@ -248,4 +248,4 @@
     #endif 
       return EXIT_SUCCESS;
     }
-
+*/

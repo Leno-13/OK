@@ -1,10 +1,13 @@
-#include "bits/stdc++.h"
+#include <bits/stdc++.h>
+#include <string>
+#include <fstream>
+#include "sito5.h"
 using namespace std;
 
 struct Graph {
     int n;
     vector<vector<int>> A;
-    Graph(int n): n(n), A(n, vector<int>(n,0)) {}
+    Graph(int n): n(n), A(n, vector<int>(n,0)){}
 
     bool get_edge(int u,int v) const { return A[u][v]; }
     void add_edge(int u,int v) { A[u][v]=A[v][u]=1; }
@@ -12,14 +15,67 @@ struct Graph {
 
     int edges() const {
         int e = 0;
+        for(int i=0;i<n;i++){
+            for(int j=i+1;j<n;j++){
+                e += A[i][j];
+            }
+        }
+        return e;
+    }
+    string graph6() const {
+        string g6;
+
+        g6.push_back(char(n + 63));
+
+        int bitcount = 0;
+        unsigned char chunk = 0; 
+
+        for (int i = 0; i < n; i++){
+            for (int j = i + 1; j < n; j++){
+                chunk = chunk << 1;
+                if(A[i][j]){
+                    chunk |= 1;
+                }
+                bitcount++;
+
+                if (bitcount == 6) {
+                    g6.push_back(char(chunk + 63));
+                    bitcount = 0;
+                    chunk = 0;
+                }
+            }
+        }
+
+        if (bitcount > 0) {
+            chunk <<= (6 - bitcount);
+            g6.push_back(char(chunk + 63));
+        }
+
+        return g6;
+    }
+
+    bool is_complete() const {
         for(int i=0;i<n;i++)
             for(int j=i+1;j<n;j++)
-                if(A[i][j]) e++;
-        return e;
+                if(!A[i][j]){
+                    return false;
+                }
+        return true;
     }
 
     double score() const {
-        return rand() % 1000;
+        string g6 = graph6();
+
+        char buffer[1024];
+        strncpy(buffer, g6.c_str(), sizeof(buffer));
+        buffer[sizeof(buffer)-1] = '\0';
+
+        long double e = eigensymmatrix(buffer);
+        if(e == 0.0L){
+            return 1e9;
+        }
+
+        return (double)e;
     }
 
     Graph neighbor() const{
@@ -89,16 +145,39 @@ Graph SA(int n=15, int target_e=87){
     return best;
 }
 
+void save(const Graph &g, double energy, int id){
+    string g6 = g.graph6();
+
+    ofstream out("results.txt", ios::app);
+    out << "id " << id << " ";
+    out << "n=" << g.n << " ";
+    out << "e=" << g.edges() << " ";
+    out << "całkowity=" << g.is_complete() << " ";
+    out << "energia=" << energy << " ";
+    out << "g6=" << g6 << "\n";
+}
+
 int main(){
     srand(time(NULL));
 
     int n=15;
     int e = 87;
-    Graph best = SA(n, e);
-    cout << "V num: " << n << endl;
-    cout << "E num: " << best.edges() << endl;
-    cout << "Score: " << best.score() << endl; 
-    // this is going to be important when sito 5 is going to be implemented
-    //for now it's just random num generator
+    const int  run = 1000;
+
+    for (int r = 1; r <= run; r++){
+        Graph best = SA(n, e);
+        double energy = best.score();
+
+        if (energy < 1e11){
+            cout << "id " << r << " ";
+            cout << "n=" << best.n << " ";
+            cout << "e=" << best.edges() << " ";
+            cout << "całkowity=" << best.is_complete() << " ";
+            cout << "energia=" << energy << "\n";
+
+            save(best, energy, r);
+        }
+        cout << "zakończono " << r << " z 1000\n";
+    }
     return 0;
 }
