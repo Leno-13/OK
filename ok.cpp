@@ -238,15 +238,9 @@ Graph SA(int n=15, int target_e=87){
     return best;
 }
 /**
- * @brief Save graph results to result.txt and update statistics.
+ * @brief Write results to JSON file for visualization.
  *
- * The graph is saved in graph6 format along with metadata such as
- * energy, number of edges, and repetition count.
- *
- * @param g Graph to save
- * @param energy Energy value of the graph
- * @param id Run identifier
- * @param result Map tracking graph repetitions
+ * @param run_data Vector of maps containing run metrics
  */
 void save_JSON(const vector<map<string,double>>& data){
     ofstream out("results.json");
@@ -262,6 +256,7 @@ void save_JSON(const vector<map<string,double>>& data){
         out << "    \"powtórzenia\": " << d.at("rep") << ",\n";
         out << "    \"time_ms\": " << d.at("time_ms") << ",\n";
         out << "    \"memory_kb\": " << d.at("memory_kb") << "\n";
+        out << "    }";
         if(i<data.size()-1){
             out<<",\n";
         }
