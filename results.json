@@ -1,0 +1,10004 @@
+{
+  "results": [
+    {
+    "id": 1,
+    "n": 15,
+    "e": 87,
+    "energia": 3.0267750815,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.733783,
+    "memory_kb": 3816
+,
+    {
+    "id": 2,
+    "n": 15,
+    "e": 87,
+    "energia": 3.89884240554,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.681244,
+    "memory_kb": 3816
+,
+    {
+    "id": 3,
+    "n": 15,
+    "e": 87,
+    "energia": 3.23784539258,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.582668,
+    "memory_kb": 3816
+,
+    {
+    "id": 4,
+    "n": 15,
+    "e": 87,
+    "energia": 4.22171233538,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.587397,
+    "memory_kb": 3816
+,
+    {
+    "id": 5,
+    "n": 15,
+    "e": 87,
+    "energia": 4.15838875469,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.578059,
+    "memory_kb": 3816
+,
+    {
+    "id": 6,
+    "n": 15,
+    "e": 87,
+    "energia": 3.01840730757,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.557761,
+    "memory_kb": 3816
+,
+    {
+    "id": 7,
+    "n": 15,
+    "e": 87,
+    "energia": 2.83063695044,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.51993,
+    "memory_kb": 3816
+,
+    {
+    "id": 8,
+    "n": 15,
+    "e": 87,
+    "energia": 4.18052819772,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.584672,
+    "memory_kb": 3816
+,
+    {
+    "id": 9,
+    "n": 15,
+    "e": 87,
+    "energia": 2.41836962872,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.487038,
+    "memory_kb": 3816
+,
+    {
+    "id": 10,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30797026462,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.511033,
+    "memory_kb": 3816
+,
+    {
+    "id": 11,
+    "n": 15,
+    "e": 87,
+    "energia": 3.72121349957,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.581315,
+    "memory_kb": 3816
+,
+    {
+    "id": 12,
+    "n": 15,
+    "e": 87,
+    "energia": 4.91018706273,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.586255,
+    "memory_kb": 3816
+,
+    {
+    "id": 13,
+    "n": 15,
+    "e": 87,
+    "energia": 4.18750140495,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.584211,
+    "memory_kb": 3816
+,
+    {
+    "id": 14,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81897866019,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.770432,
+    "memory_kb": 3816
+,
+    {
+    "id": 15,
+    "n": 15,
+    "e": 87,
+    "energia": 3.91482102473,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.749342,
+    "memory_kb": 3816
+,
+    {
+    "id": 16,
+    "n": 15,
+    "e": 87,
+    "energia": 3.93408942977,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.742629,
+    "memory_kb": 3816
+,
+    {
+    "id": 17,
+    "n": 15,
+    "e": 87,
+    "energia": 3.08157410077,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.654173,
+    "memory_kb": 3816
+,
+    {
+    "id": 18,
+    "n": 15,
+    "e": 87,
+    "energia": 3.84267592533,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.660885,
+    "memory_kb": 3816
+,
+    {
+    "id": 19,
+    "n": 15,
+    "e": 87,
+    "energia": 3.93318113395,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.603928,
+    "memory_kb": 3816
+,
+    {
+    "id": 20,
+    "n": 15,
+    "e": 87,
+    "energia": 2.57114022283,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.480415,
+    "memory_kb": 3816
+,
+    {
+    "id": 21,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00231701922,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.507957,
+    "memory_kb": 3816
+,
+    {
+    "id": 22,
+    "n": 15,
+    "e": 87,
+    "energia": 3.67118950119,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.509841,
+    "memory_kb": 3816
+,
+    {
+    "id": 23,
+    "n": 15,
+    "e": 87,
+    "energia": 2.76272756659,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.458303,
+    "memory_kb": 3816
+,
+    {
+    "id": 24,
+    "n": 15,
+    "e": 87,
+    "energia": 3.22319060741,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.488461,
+    "memory_kb": 3816
+,
+    {
+    "id": 25,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00354775859,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.483241,
+    "memory_kb": 3816
+,
+    {
+    "id": 26,
+    "n": 15,
+    "e": 87,
+    "energia": 3.86838876399,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37644,
+    "memory_kb": 3816
+,
+    {
+    "id": 27,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49224471853,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.366801,
+    "memory_kb": 3816
+,
+    {
+    "id": 28,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48403710184,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383121,
+    "memory_kb": 3816
+,
+    {
+    "id": 29,
+    "n": 15,
+    "e": 87,
+    "energia": 3.21501443236,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.387069,
+    "memory_kb": 3816
+,
+    {
+    "id": 30,
+    "n": 15,
+    "e": 87,
+    "energia": 3.92803398445,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.405985,
+    "memory_kb": 3816
+,
+    {
+    "id": 31,
+    "n": 15,
+    "e": 87,
+    "energia": 3.12051249226,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363265,
+    "memory_kb": 3816
+,
+    {
+    "id": 32,
+    "n": 15,
+    "e": 87,
+    "energia": 2.86106627662,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385656,
+    "memory_kb": 3816
+,
+    {
+    "id": 33,
+    "n": 15,
+    "e": 87,
+    "energia": 3.89835754264,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380356,
+    "memory_kb": 3816
+,
+    {
+    "id": 34,
+    "n": 15,
+    "e": 87,
+    "energia": 3.56185910881,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391938,
+    "memory_kb": 3816
+,
+    {
+    "id": 35,
+    "n": 15,
+    "e": 87,
+    "energia": 3.95178005035,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359477,
+    "memory_kb": 3816
+,
+    {
+    "id": 36,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16511697287,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365258,
+    "memory_kb": 3816
+,
+    {
+    "id": 37,
+    "n": 15,
+    "e": 87,
+    "energia": 3.3284137949,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367542,
+    "memory_kb": 3816
+,
+    {
+    "id": 38,
+    "n": 15,
+    "e": 87,
+    "energia": 3.53228722334,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365168,
+    "memory_kb": 3816
+,
+    {
+    "id": 39,
+    "n": 15,
+    "e": 87,
+    "energia": 2.41855148475,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.315665,
+    "memory_kb": 3816
+,
+    {
+    "id": 40,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05483910799,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378863,
+    "memory_kb": 3816
+,
+    {
+    "id": 41,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94338182926,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374576,
+    "memory_kb": 3816
+,
+    {
+    "id": 42,
+    "n": 15,
+    "e": 87,
+    "energia": 2.82919238327,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357724,
+    "memory_kb": 3816
+,
+    {
+    "id": 43,
+    "n": 15,
+    "e": 87,
+    "energia": 4.47725437295,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374005,
+    "memory_kb": 3816
+,
+    {
+    "id": 44,
+    "n": 15,
+    "e": 87,
+    "energia": 3.54502663724,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.351683,
+    "memory_kb": 3816
+,
+    {
+    "id": 45,
+    "n": 15,
+    "e": 87,
+    "energia": 3.69084510147,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.35543,
+    "memory_kb": 3816
+,
+    {
+    "id": 46,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58418385806,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354177,
+    "memory_kb": 3816
+,
+    {
+    "id": 47,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02720944392,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379505,
+    "memory_kb": 3816
+,
+    {
+    "id": 48,
+    "n": 15,
+    "e": 87,
+    "energia": 3.57801354206,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376419,
+    "memory_kb": 3816
+,
+    {
+    "id": 49,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30351090857,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.352073,
+    "memory_kb": 3816
+,
+    {
+    "id": 50,
+    "n": 15,
+    "e": 87,
+    "energia": 1.87500589875,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.353476,
+    "memory_kb": 3816
+,
+    {
+    "id": 51,
+    "n": 15,
+    "e": 87,
+    "energia": 3.22358911536,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.355289,
+    "memory_kb": 3816
+,
+    {
+    "id": 52,
+    "n": 15,
+    "e": 87,
+    "energia": 3.85619758363,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376569,
+    "memory_kb": 3816
+,
+    {
+    "id": 53,
+    "n": 15,
+    "e": 87,
+    "energia": 3.40224408655,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357544,
+    "memory_kb": 3816
+,
+    {
+    "id": 54,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35693207374,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374075,
+    "memory_kb": 3816
+,
+    {
+    "id": 55,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30845080314,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354078,
+    "memory_kb": 3816
+,
+    {
+    "id": 56,
+    "n": 15,
+    "e": 87,
+    "energia": 3.03747143713,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.311166,
+    "memory_kb": 3816
+,
+    {
+    "id": 57,
+    "n": 15,
+    "e": 87,
+    "energia": 3.2292316609,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.306988,
+    "memory_kb": 3816
+,
+    {
+    "id": 58,
+    "n": 15,
+    "e": 87,
+    "energia": 2.83363799773,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367052,
+    "memory_kb": 3816
+,
+    {
+    "id": 59,
+    "n": 15,
+    "e": 87,
+    "energia": 3.9656595734,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377692,
+    "memory_kb": 3816
+,
+    {
+    "id": 60,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7079352566,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.352414,
+    "memory_kb": 3816
+,
+    {
+    "id": 61,
+    "n": 15,
+    "e": 87,
+    "energia": 2.62022117239,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356492,
+    "memory_kb": 3816
+,
+    {
+    "id": 62,
+    "n": 15,
+    "e": 87,
+    "energia": 3.71177158005,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.355179,
+    "memory_kb": 3816
+,
+    {
+    "id": 63,
+    "n": 15,
+    "e": 87,
+    "energia": 3.00002470827,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.353256,
+    "memory_kb": 3816
+,
+    {
+    "id": 64,
+    "n": 15,
+    "e": 87,
+    "energia": 4.07840581026,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377642,
+    "memory_kb": 3816
+,
+    {
+    "id": 65,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76681228844,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.352884,
+    "memory_kb": 3816
+,
+    {
+    "id": 66,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07968313696,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375618,
+    "memory_kb": 3816
+,
+    {
+    "id": 67,
+    "n": 15,
+    "e": 87,
+    "energia": 3.4594690234,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378353,
+    "memory_kb": 3816
+,
+    {
+    "id": 68,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00553290645,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354448,
+    "memory_kb": 3816
+,
+    {
+    "id": 69,
+    "n": 15,
+    "e": 87,
+    "energia": 2.80776614845,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356211,
+    "memory_kb": 3816
+,
+    {
+    "id": 70,
+    "n": 15,
+    "e": 87,
+    "energia": 3.18327234092,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.352575,
+    "memory_kb": 3816
+,
+    {
+    "id": 71,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10262138418,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.350891,
+    "memory_kb": 3816
+,
+    {
+    "id": 72,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02209255211,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375177,
+    "memory_kb": 3816
+,
+    {
+    "id": 73,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50000617718,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388342,
+    "memory_kb": 3816
+,
+    {
+    "id": 74,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94628867161,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38194,
+    "memory_kb": 3816
+,
+    {
+    "id": 75,
+    "n": 15,
+    "e": 87,
+    "energia": 3.00742378986,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367763,
+    "memory_kb": 3816
+,
+    {
+    "id": 76,
+    "n": 15,
+    "e": 87,
+    "energia": 4.14771376442,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379425,
+    "memory_kb": 3816
+,
+    {
+    "id": 77,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30071292421,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.495373,
+    "memory_kb": 3816
+,
+    {
+    "id": 78,
+    "n": 15,
+    "e": 87,
+    "energia": 3.85022240559,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.487188,
+    "memory_kb": 3816
+,
+    {
+    "id": 79,
+    "n": 15,
+    "e": 87,
+    "energia": 4.63838757659,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.515331,
+    "memory_kb": 3816
+,
+    {
+    "id": 80,
+    "n": 15,
+    "e": 87,
+    "energia": 3.84580722235,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.532744,
+    "memory_kb": 3816
+,
+    {
+    "id": 81,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13411598271,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.732079,
+    "memory_kb": 3816
+,
+    {
+    "id": 82,
+    "n": 15,
+    "e": 87,
+    "energia": 3.19626937089,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.756356,
+    "memory_kb": 3816
+,
+    {
+    "id": 83,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10805632386,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.47747,
+    "memory_kb": 3816
+,
+    {
+    "id": 84,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7335566097,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.444017,
+    "memory_kb": 3816
+,
+    {
+    "id": 85,
+    "n": 15,
+    "e": 87,
+    "energia": 2.95081852288,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.420944,
+    "memory_kb": 3816
+,
+    {
+    "id": 86,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50978754094,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.425312,
+    "memory_kb": 3816
+,
+    {
+    "id": 87,
+    "n": 15,
+    "e": 87,
+    "energia": 3.03740618963,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380377,
+    "memory_kb": 3816
+,
+    {
+    "id": 88,
+    "n": 15,
+    "e": 87,
+    "energia": 3.53937554806,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389444,
+    "memory_kb": 3816
+,
+    {
+    "id": 89,
+    "n": 15,
+    "e": 87,
+    "energia": 3.18528722983,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369887,
+    "memory_kb": 3816
+,
+    {
+    "id": 90,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6149676799,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.35559,
+    "memory_kb": 3816
+,
+    {
+    "id": 91,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6701089205,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384434,
+    "memory_kb": 3816
+,
+    {
+    "id": 92,
+    "n": 15,
+    "e": 87,
+    "energia": 4.23253533509,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381218,
+    "memory_kb": 3816
+,
+    {
+    "id": 93,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07137747546,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380557,
+    "memory_kb": 3816
+,
+    {
+    "id": 94,
+    "n": 15,
+    "e": 87,
+    "energia": 3.97440205879,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388312,
+    "memory_kb": 3816
+,
+    {
+    "id": 95,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13505015307,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380076,
+    "memory_kb": 3816
+,
+    {
+    "id": 96,
+    "n": 15,
+    "e": 87,
+    "energia": 2.96128582644,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.310285,
+    "memory_kb": 3816
+,
+    {
+    "id": 97,
+    "n": 15,
+    "e": 87,
+    "energia": 3.85895950279,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361841,
+    "memory_kb": 3816
+,
+    {
+    "id": 98,
+    "n": 15,
+    "e": 87,
+    "energia": 2.97294512908,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356422,
+    "memory_kb": 3816
+,
+    {
+    "id": 99,
+    "n": 15,
+    "e": 87,
+    "energia": 3.05998176107,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361822,
+    "memory_kb": 3816
+,
+    {
+    "id": 100,
+    "n": 15,
+    "e": 87,
+    "energia": 3.51908168442,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380076,
+    "memory_kb": 3816
+,
+    {
+    "id": 101,
+    "n": 15,
+    "e": 87,
+    "energia": 4.08247948889,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378583,
+    "memory_kb": 3816
+,
+    {
+    "id": 102,
+    "n": 15,
+    "e": 87,
+    "energia": 4.24460213558,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384385,
+    "memory_kb": 3816
+,
+    {
+    "id": 103,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07831271094,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358155,
+    "memory_kb": 3816
+,
+    {
+    "id": 104,
+    "n": 15,
+    "e": 87,
+    "energia": 3.14095222378,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362974,
+    "memory_kb": 3816
+,
+    {
+    "id": 105,
+    "n": 15,
+    "e": 87,
+    "energia": 3.53256282307,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383953,
+    "memory_kb": 3816
+,
+    {
+    "id": 106,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76899634139,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376209,
+    "memory_kb": 3816
+,
+    {
+    "id": 107,
+    "n": 15,
+    "e": 87,
+    "energia": 3.90121332222,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379215,
+    "memory_kb": 3816
+,
+    {
+    "id": 108,
+    "n": 15,
+    "e": 87,
+    "energia": 4.0361332337,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37633,
+    "memory_kb": 3816
+,
+    {
+    "id": 109,
+    "n": 15,
+    "e": 87,
+    "energia": 3.77970363225,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376921,
+    "memory_kb": 3816
+,
+    {
+    "id": 110,
+    "n": 15,
+    "e": 87,
+    "energia": 4.36554621072,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381078,
+    "memory_kb": 3816
+,
+    {
+    "id": 111,
+    "n": 15,
+    "e": 87,
+    "energia": 3.17911937952,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.539696,
+    "memory_kb": 3816
+,
+    {
+    "id": 112,
+    "n": 15,
+    "e": 87,
+    "energia": 3.18452311796,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.499711,
+    "memory_kb": 3816
+,
+    {
+    "id": 113,
+    "n": 15,
+    "e": 87,
+    "energia": 4.30874042333,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.567098,
+    "memory_kb": 3816
+,
+    {
+    "id": 114,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31050002035,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.58904,
+    "memory_kb": 3816
+,
+    {
+    "id": 115,
+    "n": 15,
+    "e": 87,
+    "energia": 3.14210204431,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.601654,
+    "memory_kb": 3816
+,
+    {
+    "id": 116,
+    "n": 15,
+    "e": 87,
+    "energia": 3.37382029339,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.605892,
+    "memory_kb": 3816
+,
+    {
+    "id": 117,
+    "n": 15,
+    "e": 87,
+    "energia": 3.14743977664,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.577338,
+    "memory_kb": 3816
+,
+    {
+    "id": 118,
+    "n": 15,
+    "e": 87,
+    "energia": 3.3719504349,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.44617,
+    "memory_kb": 3816
+,
+    {
+    "id": 119,
+    "n": 15,
+    "e": 87,
+    "energia": 3.06907529516,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.425972,
+    "memory_kb": 3816
+,
+    {
+    "id": 120,
+    "n": 15,
+    "e": 87,
+    "energia": 3.59981853646,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385606,
+    "memory_kb": 3816
+,
+    {
+    "id": 121,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31326976239,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.343046,
+    "memory_kb": 3816
+,
+    {
+    "id": 122,
+    "n": 15,
+    "e": 87,
+    "energia": 4.15294143271,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391448,
+    "memory_kb": 3816
+,
+    {
+    "id": 123,
+    "n": 15,
+    "e": 87,
+    "energia": 3.17447015957,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.35544,
+    "memory_kb": 3816
+,
+    {
+    "id": 124,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10620158501,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.343738,
+    "memory_kb": 3816
+,
+    {
+    "id": 125,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81388491339,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383312,
+    "memory_kb": 3816
+,
+    {
+    "id": 126,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35000562549,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359547,
+    "memory_kb": 3816
+,
+    {
+    "id": 127,
+    "n": 15,
+    "e": 87,
+    "energia": 4.11684716676,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.403991,
+    "memory_kb": 3816
+,
+    {
+    "id": 128,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42733374879,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358716,
+    "memory_kb": 3816
+,
+    {
+    "id": 129,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41311689013,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356702,
+    "memory_kb": 3816
+,
+    {
+    "id": 130,
+    "n": 15,
+    "e": 87,
+    "energia": 3.11631759755,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365999,
+    "memory_kb": 3816
+,
+    {
+    "id": 131,
+    "n": 15,
+    "e": 87,
+    "energia": 3.18866638902,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383453,
+    "memory_kb": 3816
+,
+    {
+    "id": 132,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65800715104,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388051,
+    "memory_kb": 3816
+,
+    {
+    "id": 133,
+    "n": 15,
+    "e": 87,
+    "energia": 2.96965106695,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358666,
+    "memory_kb": 3816
+,
+    {
+    "id": 134,
+    "n": 15,
+    "e": 87,
+    "energia": 2.88443749181,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358456,
+    "memory_kb": 3816
+,
+    {
+    "id": 135,
+    "n": 15,
+    "e": 87,
+    "energia": 3.74075284968,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.3608,
+    "memory_kb": 3816
+,
+    {
+    "id": 136,
+    "n": 15,
+    "e": 87,
+    "energia": 3.37604336578,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354969,
+    "memory_kb": 3816
+,
+    {
+    "id": 137,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82487646151,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37673,
+    "memory_kb": 3816
+,
+    {
+    "id": 138,
+    "n": 15,
+    "e": 87,
+    "energia": 3.99848625305,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380657,
+    "memory_kb": 3816
+,
+    {
+    "id": 139,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8337236845,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.403481,
+    "memory_kb": 3816
+,
+    {
+    "id": 140,
+    "n": 15,
+    "e": 87,
+    "energia": 4.03189425384,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385937,
+    "memory_kb": 3816
+,
+    {
+    "id": 141,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41135036323,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359658,
+    "memory_kb": 3816
+,
+    {
+    "id": 142,
+    "n": 15,
+    "e": 87,
+    "energia": 3.51799886902,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380226,
+    "memory_kb": 3816
+,
+    {
+    "id": 143,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10580530834,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383222,
+    "memory_kb": 3816
+,
+    {
+    "id": 144,
+    "n": 15,
+    "e": 87,
+    "energia": 3.91872221461,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.353135,
+    "memory_kb": 3816
+,
+    {
+    "id": 145,
+    "n": 15,
+    "e": 87,
+    "energia": 4.41883163762,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385727,
+    "memory_kb": 3816
+,
+    {
+    "id": 146,
+    "n": 15,
+    "e": 87,
+    "energia": 3.40893694512,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357574,
+    "memory_kb": 3816
+,
+    {
+    "id": 147,
+    "n": 15,
+    "e": 87,
+    "energia": 4.2895365726,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375247,
+    "memory_kb": 3816
+,
+    {
+    "id": 148,
+    "n": 15,
+    "e": 87,
+    "energia": 4.34139017082,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382812,
+    "memory_kb": 3816
+,
+    {
+    "id": 149,
+    "n": 15,
+    "e": 87,
+    "energia": 4.23221709955,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378534,
+    "memory_kb": 3816
+,
+    {
+    "id": 150,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39055705501,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378714,
+    "memory_kb": 3816
+,
+    {
+    "id": 151,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62723435332,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361972,
+    "memory_kb": 3816
+,
+    {
+    "id": 152,
+    "n": 15,
+    "e": 87,
+    "energia": 3.9971706405,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.519409,
+    "memory_kb": 3816
+,
+    {
+    "id": 153,
+    "n": 15,
+    "e": 87,
+    "energia": 4.29812085422,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.519849,
+    "memory_kb": 3816
+,
+    {
+    "id": 154,
+    "n": 15,
+    "e": 87,
+    "energia": 4.11804028499,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.51979,
+    "memory_kb": 3816
+,
+    {
+    "id": 155,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48663048501,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.507726,
+    "memory_kb": 3816
+,
+    {
+    "id": 156,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52727878076,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.512746,
+    "memory_kb": 3816
+,
+    {
+    "id": 157,
+    "n": 15,
+    "e": 87,
+    "energia": 4.16392943209,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.739703,
+    "memory_kb": 3816
+,
+    {
+    "id": 158,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76516398581,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.752067,
+    "memory_kb": 3816
+,
+    {
+    "id": 159,
+    "n": 15,
+    "e": 87,
+    "energia": 3.2839298061,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.542622,
+    "memory_kb": 3816
+,
+    {
+    "id": 160,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89748731217,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.405524,
+    "memory_kb": 3816
+,
+    {
+    "id": 161,
+    "n": 15,
+    "e": 87,
+    "energia": 2.31198956649,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399102,
+    "memory_kb": 3816
+,
+    {
+    "id": 162,
+    "n": 15,
+    "e": 87,
+    "energia": 3.57242591274,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.415793,
+    "memory_kb": 3816
+,
+    {
+    "id": 163,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17817728644,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380247,
+    "memory_kb": 3816
+,
+    {
+    "id": 164,
+    "n": 15,
+    "e": 87,
+    "energia": 2.91184818713,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36086,
+    "memory_kb": 3816
+,
+    {
+    "id": 165,
+    "n": 15,
+    "e": 87,
+    "energia": 3.29012901132,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358996,
+    "memory_kb": 3816
+,
+    {
+    "id": 166,
+    "n": 15,
+    "e": 87,
+    "energia": 2.67792582959,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380096,
+    "memory_kb": 3816
+,
+    {
+    "id": 167,
+    "n": 15,
+    "e": 87,
+    "energia": 3.28435182946,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389935,
+    "memory_kb": 3816
+,
+    {
+    "id": 168,
+    "n": 15,
+    "e": 87,
+    "energia": 3.17648897862,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384915,
+    "memory_kb": 3816
+,
+    {
+    "id": 169,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65505219606,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380026,
+    "memory_kb": 3816
+,
+    {
+    "id": 170,
+    "n": 15,
+    "e": 87,
+    "energia": 4.32674743909,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38183,
+    "memory_kb": 3816
+,
+    {
+    "id": 171,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50498282101,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376389,
+    "memory_kb": 3816
+,
+    {
+    "id": 172,
+    "n": 15,
+    "e": 87,
+    "energia": 4.03762156502,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385747,
+    "memory_kb": 3816
+,
+    {
+    "id": 173,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35501141939,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378132,
+    "memory_kb": 3816
+,
+    {
+    "id": 174,
+    "n": 15,
+    "e": 87,
+    "energia": 2.48490330292,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.310465,
+    "memory_kb": 3816
+,
+    {
+    "id": 175,
+    "n": 15,
+    "e": 87,
+    "energia": 3.28392436764,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380527,
+    "memory_kb": 3816
+,
+    {
+    "id": 176,
+    "n": 15,
+    "e": 87,
+    "energia": 3.11084963795,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.353115,
+    "memory_kb": 3816
+,
+    {
+    "id": 177,
+    "n": 15,
+    "e": 87,
+    "energia": 3.88712124168,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356863,
+    "memory_kb": 3816
+,
+    {
+    "id": 178,
+    "n": 15,
+    "e": 87,
+    "energia": 3.14819776571,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362393,
+    "memory_kb": 3816
+,
+    {
+    "id": 179,
+    "n": 15,
+    "e": 87,
+    "energia": 3.60322824287,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378133,
+    "memory_kb": 3816
+,
+    {
+    "id": 180,
+    "n": 15,
+    "e": 87,
+    "energia": 2.44862091408,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.310665,
+    "memory_kb": 3816
+,
+    {
+    "id": 181,
+    "n": 15,
+    "e": 87,
+    "energia": 2.95306979066,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.35547,
+    "memory_kb": 3816
+,
+    {
+    "id": 182,
+    "n": 15,
+    "e": 87,
+    "energia": 3.77841065145,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380647,
+    "memory_kb": 3816
+,
+    {
+    "id": 183,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87646175069,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.387199,
+    "memory_kb": 3816
+,
+    {
+    "id": 184,
+    "n": 15,
+    "e": 87,
+    "energia": 3.90875149902,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354648,
+    "memory_kb": 3816
+,
+    {
+    "id": 185,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35952697893,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.309994,
+    "memory_kb": 3816
+,
+    {
+    "id": 186,
+    "n": 15,
+    "e": 87,
+    "energia": 4.52433169575,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385326,
+    "memory_kb": 3816
+,
+    {
+    "id": 187,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62338895795,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378092,
+    "memory_kb": 3816
+,
+    {
+    "id": 188,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76801945555,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37659,
+    "memory_kb": 3816
+,
+    {
+    "id": 189,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16395827053,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384514,
+    "memory_kb": 3816
+,
+    {
+    "id": 190,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41836976107,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356021,
+    "memory_kb": 3816
+,
+    {
+    "id": 191,
+    "n": 15,
+    "e": 87,
+    "energia": 3.12193209803,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.470797,
+    "memory_kb": 3816
+,
+    {
+    "id": 192,
+    "n": 15,
+    "e": 87,
+    "energia": 3.80481926779,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.483271,
+    "memory_kb": 3816
+,
+    {
+    "id": 193,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45519852262,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.475335,
+    "memory_kb": 3816
+,
+    {
+    "id": 194,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81978238084,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.429649,
+    "memory_kb": 3816
+,
+    {
+    "id": 195,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16098631907,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.406937,
+    "memory_kb": 3816
+,
+    {
+    "id": 196,
+    "n": 15,
+    "e": 87,
+    "energia": 3.93437154084,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388472,
+    "memory_kb": 3816
+,
+    {
+    "id": 197,
+    "n": 15,
+    "e": 87,
+    "energia": 2.61249169824,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394153,
+    "memory_kb": 3816
+,
+    {
+    "id": 198,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87332178554,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.501946,
+    "memory_kb": 3816
+,
+    {
+    "id": 199,
+    "n": 15,
+    "e": 87,
+    "energia": 4.2557198439,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.954007,
+    "memory_kb": 3816
+,
+    {
+    "id": 200,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50659137826,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.494321,
+    "memory_kb": 3816
+,
+    {
+    "id": 201,
+    "n": 15,
+    "e": 87,
+    "energia": 2.2759033545,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.344278,
+    "memory_kb": 3816
+,
+    {
+    "id": 202,
+    "n": 15,
+    "e": 87,
+    "energia": 2.77896054693,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363214,
+    "memory_kb": 3816
+,
+    {
+    "id": 203,
+    "n": 15,
+    "e": 87,
+    "energia": 3.78540146105,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391578,
+    "memory_kb": 3816
+,
+    {
+    "id": 204,
+    "n": 15,
+    "e": 87,
+    "energia": 2.96734535591,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370438,
+    "memory_kb": 3816
+,
+    {
+    "id": 205,
+    "n": 15,
+    "e": 87,
+    "energia": 2.84133924321,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361591,
+    "memory_kb": 3816
+,
+    {
+    "id": 206,
+    "n": 15,
+    "e": 87,
+    "energia": 3.19848207571,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385476,
+    "memory_kb": 3816
+,
+    {
+    "id": 207,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50737163417,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395274,
+    "memory_kb": 3816
+,
+    {
+    "id": 208,
+    "n": 15,
+    "e": 87,
+    "energia": 2.75759029543,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358175,
+    "memory_kb": 3816
+,
+    {
+    "id": 209,
+    "n": 15,
+    "e": 87,
+    "energia": 4.06067768708,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384876,
+    "memory_kb": 3816
+,
+    {
+    "id": 210,
+    "n": 15,
+    "e": 87,
+    "energia": 4.25816580249,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37718,
+    "memory_kb": 3816
+,
+    {
+    "id": 211,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47517180088,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.387991,
+    "memory_kb": 3816
+,
+    {
+    "id": 212,
+    "n": 15,
+    "e": 87,
+    "energia": 3.70924048752,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.425873,
+    "memory_kb": 3816
+,
+    {
+    "id": 213,
+    "n": 15,
+    "e": 87,
+    "energia": 2.90907245169,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381929,
+    "memory_kb": 3816
+,
+    {
+    "id": 214,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42547940114,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384765,
+    "memory_kb": 3816
+,
+    {
+    "id": 215,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8559882911,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384224,
+    "memory_kb": 3816
+,
+    {
+    "id": 216,
+    "n": 15,
+    "e": 87,
+    "energia": 2.94890326848,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361091,
+    "memory_kb": 3816
+,
+    {
+    "id": 217,
+    "n": 15,
+    "e": 87,
+    "energia": 3.28943758355,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.360459,
+    "memory_kb": 3816
+,
+    {
+    "id": 218,
+    "n": 15,
+    "e": 87,
+    "energia": 4.02154469687,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374746,
+    "memory_kb": 3816
+,
+    {
+    "id": 219,
+    "n": 15,
+    "e": 87,
+    "energia": 3.61821194253,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381038,
+    "memory_kb": 3816
+,
+    {
+    "id": 220,
+    "n": 15,
+    "e": 87,
+    "energia": 3.77015395868,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.31317,
+    "memory_kb": 3816
+,
+    {
+    "id": 221,
+    "n": 15,
+    "e": 87,
+    "energia": 3.84487640351,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377301,
+    "memory_kb": 3816
+,
+    {
+    "id": 222,
+    "n": 15,
+    "e": 87,
+    "energia": 4.23153657372,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38219,
+    "memory_kb": 3816
+,
+    {
+    "id": 223,
+    "n": 15,
+    "e": 87,
+    "energia": 3.63500154938,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376149,
+    "memory_kb": 3816
+,
+    {
+    "id": 224,
+    "n": 15,
+    "e": 87,
+    "energia": 3.23344488281,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.316696,
+    "memory_kb": 3816
+,
+    {
+    "id": 225,
+    "n": 15,
+    "e": 87,
+    "energia": 2.8294325254,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.347224,
+    "memory_kb": 3816
+,
+    {
+    "id": 226,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76944672405,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390876,
+    "memory_kb": 3816
+,
+    {
+    "id": 227,
+    "n": 15,
+    "e": 87,
+    "energia": 3.9224528619,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386298,
+    "memory_kb": 3816
+,
+    {
+    "id": 228,
+    "n": 15,
+    "e": 87,
+    "energia": 3.63321259769,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.446011,
+    "memory_kb": 3816
+,
+    {
+    "id": 229,
+    "n": 15,
+    "e": 87,
+    "energia": 2.97138059242,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393161,
+    "memory_kb": 3816
+,
+    {
+    "id": 230,
+    "n": 15,
+    "e": 87,
+    "energia": 3.80839560194,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.344269,
+    "memory_kb": 3816
+,
+    {
+    "id": 231,
+    "n": 15,
+    "e": 87,
+    "energia": 2.78368710541,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.421153,
+    "memory_kb": 3816
+,
+    {
+    "id": 232,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44181833216,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.502567,
+    "memory_kb": 3816
+,
+    {
+    "id": 233,
+    "n": 15,
+    "e": 87,
+    "energia": 2.85817526966,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.420943,
+    "memory_kb": 3816
+,
+    {
+    "id": 234,
+    "n": 15,
+    "e": 87,
+    "energia": 2.93749557545,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.539367,
+    "memory_kb": 3816
+,
+    {
+    "id": 235,
+    "n": 15,
+    "e": 87,
+    "energia": 2.75042731745,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.648703,
+    "memory_kb": 3816
+,
+    {
+    "id": 236,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48709564377,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.648722,
+    "memory_kb": 3816
+,
+    {
+    "id": 237,
+    "n": 15,
+    "e": 87,
+    "energia": 3.9240071945,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.499231,
+    "memory_kb": 3816
+,
+    {
+    "id": 238,
+    "n": 15,
+    "e": 87,
+    "energia": 4.79037910136,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.450388,
+    "memory_kb": 3816
+,
+    {
+    "id": 239,
+    "n": 15,
+    "e": 87,
+    "energia": 3.23852090119,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.423268,
+    "memory_kb": 3816
+,
+    {
+    "id": 240,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05868546673,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.414301,
+    "memory_kb": 3816
+,
+    {
+    "id": 241,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44034708816,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365258,
+    "memory_kb": 3816
+,
+    {
+    "id": 242,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48489645601,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388963,
+    "memory_kb": 3816
+,
+    {
+    "id": 243,
+    "n": 15,
+    "e": 87,
+    "energia": 3.90805790861,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379756,
+    "memory_kb": 3816
+,
+    {
+    "id": 244,
+    "n": 15,
+    "e": 87,
+    "energia": 2.98028902694,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383482,
+    "memory_kb": 3816
+,
+    {
+    "id": 245,
+    "n": 15,
+    "e": 87,
+    "energia": 3.96759071097,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377621,
+    "memory_kb": 3816
+,
+    {
+    "id": 246,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46988445344,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.355841,
+    "memory_kb": 3816
+,
+    {
+    "id": 247,
+    "n": 15,
+    "e": 87,
+    "energia": 2.94040194192,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381569,
+    "memory_kb": 3816
+,
+    {
+    "id": 248,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47377666424,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357754,
+    "memory_kb": 3816
+,
+    {
+    "id": 249,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35533342862,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379966,
+    "memory_kb": 3816
+,
+    {
+    "id": 250,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82208691084,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388802,
+    "memory_kb": 3816
+,
+    {
+    "id": 251,
+    "n": 15,
+    "e": 87,
+    "energia": 4.34420559755,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382611,
+    "memory_kb": 3816
+,
+    {
+    "id": 252,
+    "n": 15,
+    "e": 87,
+    "energia": 4.28135820762,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390916,
+    "memory_kb": 3816
+,
+    {
+    "id": 253,
+    "n": 15,
+    "e": 87,
+    "energia": 3.93789990865,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380947,
+    "memory_kb": 3816
+,
+    {
+    "id": 254,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81447057028,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378633,
+    "memory_kb": 3816
+,
+    {
+    "id": 255,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45916069456,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358215,
+    "memory_kb": 3816
+,
+    {
+    "id": 256,
+    "n": 15,
+    "e": 87,
+    "energia": 3.89543377214,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379716,
+    "memory_kb": 3816
+,
+    {
+    "id": 257,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13019195685,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.387991,
+    "memory_kb": 3816
+,
+    {
+    "id": 258,
+    "n": 15,
+    "e": 87,
+    "energia": 4.1587009315,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379535,
+    "memory_kb": 3816
+,
+    {
+    "id": 259,
+    "n": 15,
+    "e": 87,
+    "energia": 3.38400579818,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380046,
+    "memory_kb": 3816
+,
+    {
+    "id": 260,
+    "n": 15,
+    "e": 87,
+    "energia": 3.1142974117,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362242,
+    "memory_kb": 3816
+,
+    {
+    "id": 261,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07428596996,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356832,
+    "memory_kb": 3816
+,
+    {
+    "id": 262,
+    "n": 15,
+    "e": 87,
+    "energia": 3.13939002039,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356351,
+    "memory_kb": 3816
+,
+    {
+    "id": 263,
+    "n": 15,
+    "e": 87,
+    "energia": 4.10270448762,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380266,
+    "memory_kb": 3816
+,
+    {
+    "id": 264,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62493108099,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381479,
+    "memory_kb": 3816
+,
+    {
+    "id": 265,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7410325345,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38218,
+    "memory_kb": 3816
+,
+    {
+    "id": 266,
+    "n": 15,
+    "e": 87,
+    "energia": 3.1260314581,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379445,
+    "memory_kb": 3816
+,
+    {
+    "id": 267,
+    "n": 15,
+    "e": 87,
+    "energia": 3.34691931622,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356561,
+    "memory_kb": 3816
+,
+    {
+    "id": 268,
+    "n": 15,
+    "e": 87,
+    "energia": 3.51087124122,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362193,
+    "memory_kb": 3816
+,
+    {
+    "id": 269,
+    "n": 15,
+    "e": 87,
+    "energia": 2.87930383674,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377801,
+    "memory_kb": 3816
+,
+    {
+    "id": 270,
+    "n": 15,
+    "e": 87,
+    "energia": 3.19947131333,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.35561,
+    "memory_kb": 3816
+,
+    {
+    "id": 271,
+    "n": 15,
+    "e": 87,
+    "energia": 3.83863633838,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380897,
+    "memory_kb": 3816
+,
+    {
+    "id": 272,
+    "n": 15,
+    "e": 87,
+    "energia": 3.27183746294,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.538385,
+    "memory_kb": 3816
+,
+    {
+    "id": 273,
+    "n": 15,
+    "e": 87,
+    "energia": 3.26052206419,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.421153,
+    "memory_kb": 3816
+,
+    {
+    "id": 274,
+    "n": 15,
+    "e": 87,
+    "energia": 3.53197446839,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.537292,
+    "memory_kb": 3816
+,
+    {
+    "id": 275,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6744397035,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.633093,
+    "memory_kb": 3816
+,
+    {
+    "id": 276,
+    "n": 15,
+    "e": 87,
+    "energia": 4.45120841367,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.724766,
+    "memory_kb": 3816
+,
+    {
+    "id": 277,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39294425705,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.606453,
+    "memory_kb": 3816
+,
+    {
+    "id": 278,
+    "n": 15,
+    "e": 87,
+    "energia": 4.07066457665,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.513327,
+    "memory_kb": 3816
+,
+    {
+    "id": 279,
+    "n": 15,
+    "e": 87,
+    "energia": 3.74832338708,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.448345,
+    "memory_kb": 3816
+,
+    {
+    "id": 280,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76038745447,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.452552,
+    "memory_kb": 3816
+,
+    {
+    "id": 281,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7017235432,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382651,
+    "memory_kb": 3816
+,
+    {
+    "id": 282,
+    "n": 15,
+    "e": 87,
+    "energia": 4.48832135532,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390907,
+    "memory_kb": 3816
+,
+    {
+    "id": 283,
+    "n": 15,
+    "e": 87,
+    "energia": 2.97575900151,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.316256,
+    "memory_kb": 3816
+,
+    {
+    "id": 284,
+    "n": 15,
+    "e": 87,
+    "energia": 4.52388894938,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383192,
+    "memory_kb": 3816
+,
+    {
+    "id": 285,
+    "n": 15,
+    "e": 87,
+    "energia": 2.99942806514,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385887,
+    "memory_kb": 3816
+,
+    {
+    "id": 286,
+    "n": 15,
+    "e": 87,
+    "energia": 2.5408829245,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.320644,
+    "memory_kb": 3816
+,
+    {
+    "id": 287,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87795366112,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389334,
+    "memory_kb": 3816
+,
+    {
+    "id": 288,
+    "n": 15,
+    "e": 87,
+    "energia": 4.02721190652,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384905,
+    "memory_kb": 3816
+,
+    {
+    "id": 289,
+    "n": 15,
+    "e": 87,
+    "energia": 2.87012225658,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.340471,
+    "memory_kb": 3816
+,
+    {
+    "id": 290,
+    "n": 15,
+    "e": 87,
+    "energia": 3.95274711994,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385646,
+    "memory_kb": 3816
+,
+    {
+    "id": 291,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8098070242,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377752,
+    "memory_kb": 3816
+,
+    {
+    "id": 292,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05948293027,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378232,
+    "memory_kb": 3816
+,
+    {
+    "id": 293,
+    "n": 15,
+    "e": 87,
+    "energia": 3.23121425984,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361481,
+    "memory_kb": 3816
+,
+    {
+    "id": 294,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31349908465,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354267,
+    "memory_kb": 3816
+,
+    {
+    "id": 295,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46306511119,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377983,
+    "memory_kb": 3816
+,
+    {
+    "id": 296,
+    "n": 15,
+    "e": 87,
+    "energia": 3.14290174427,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359587,
+    "memory_kb": 3816
+,
+    {
+    "id": 297,
+    "n": 15,
+    "e": 87,
+    "energia": 3.34710195578,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378183,
+    "memory_kb": 3816
+,
+    {
+    "id": 298,
+    "n": 15,
+    "e": 87,
+    "energia": 3.80778408244,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382441,
+    "memory_kb": 3816
+,
+    {
+    "id": 299,
+    "n": 15,
+    "e": 87,
+    "energia": 2.1635580389,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.289706,
+    "memory_kb": 3816
+,
+    {
+    "id": 300,
+    "n": 15,
+    "e": 87,
+    "energia": 2.69005747591,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.35578,
+    "memory_kb": 3816
+,
+    {
+    "id": 301,
+    "n": 15,
+    "e": 87,
+    "energia": 4.34136095882,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384675,
+    "memory_kb": 3816
+,
+    {
+    "id": 302,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16373758764,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.355119,
+    "memory_kb": 3816
+,
+    {
+    "id": 303,
+    "n": 15,
+    "e": 87,
+    "energia": 3.92106741728,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374646,
+    "memory_kb": 3816
+,
+    {
+    "id": 304,
+    "n": 15,
+    "e": 87,
+    "energia": 3.4610852083,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358796,
+    "memory_kb": 3816
+,
+    {
+    "id": 305,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46877637448,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.316937,
+    "memory_kb": 3816
+,
+    {
+    "id": 306,
+    "n": 15,
+    "e": 87,
+    "energia": 4.42006434834,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359096,
+    "memory_kb": 3816
+,
+    {
+    "id": 307,
+    "n": 15,
+    "e": 87,
+    "energia": 4.28374118906,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362273,
+    "memory_kb": 3816
+,
+    {
+    "id": 308,
+    "n": 15,
+    "e": 87,
+    "energia": 3.66091679949,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379285,
+    "memory_kb": 3816
+,
+    {
+    "id": 309,
+    "n": 15,
+    "e": 87,
+    "energia": 3.83500476409,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383493,
+    "memory_kb": 3816
+,
+    {
+    "id": 310,
+    "n": 15,
+    "e": 87,
+    "energia": 2.90531898326,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.343187,
+    "memory_kb": 3816
+,
+    {
+    "id": 311,
+    "n": 15,
+    "e": 87,
+    "energia": 3.60458551549,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.518988,
+    "memory_kb": 3816
+,
+    {
+    "id": 312,
+    "n": 15,
+    "e": 87,
+    "energia": 3.57970360062,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.497818,
+    "memory_kb": 3816
+,
+    {
+    "id": 313,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58795996821,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.478712,
+    "memory_kb": 3816
+,
+    {
+    "id": 314,
+    "n": 15,
+    "e": 87,
+    "energia": 2.46667261268,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.51983,
+    "memory_kb": 3816
+,
+    {
+    "id": 315,
+    "n": 15,
+    "e": 87,
+    "energia": 3.40582729687,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.752358,
+    "memory_kb": 3816
+,
+    {
+    "id": 316,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05443327612,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.580083,
+    "memory_kb": 3816
+,
+    {
+    "id": 317,
+    "n": 15,
+    "e": 87,
+    "energia": 4.26725842106,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.480585,
+    "memory_kb": 3816
+,
+    {
+    "id": 318,
+    "n": 15,
+    "e": 87,
+    "energia": 3.70842402779,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.498689,
+    "memory_kb": 3816
+,
+    {
+    "id": 319,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50727142296,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.438496,
+    "memory_kb": 3816
+,
+    {
+    "id": 320,
+    "n": 15,
+    "e": 87,
+    "energia": 3.66727533787,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.40833,
+    "memory_kb": 3816
+,
+    {
+    "id": 321,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6371012087,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.422506,
+    "memory_kb": 3816
+,
+    {
+    "id": 322,
+    "n": 15,
+    "e": 87,
+    "energia": 4.08688132837,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383112,
+    "memory_kb": 3816
+,
+    {
+    "id": 323,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31650135993,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.360259,
+    "memory_kb": 3816
+,
+    {
+    "id": 324,
+    "n": 15,
+    "e": 87,
+    "energia": 3.1116366067,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362724,
+    "memory_kb": 3816
+,
+    {
+    "id": 325,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75976646074,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38731,
+    "memory_kb": 3816
+,
+    {
+    "id": 326,
+    "n": 15,
+    "e": 87,
+    "energia": 3.440330239,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389463,
+    "memory_kb": 3816
+,
+    {
+    "id": 327,
+    "n": 15,
+    "e": 87,
+    "energia": 2.41988826013,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397419,
+    "memory_kb": 3816
+,
+    {
+    "id": 328,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6118488784,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385456,
+    "memory_kb": 3816
+,
+    {
+    "id": 329,
+    "n": 15,
+    "e": 87,
+    "energia": 4.04544567644,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38756,
+    "memory_kb": 3816
+,
+    {
+    "id": 330,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00009122441,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377752,
+    "memory_kb": 3816
+,
+    {
+    "id": 331,
+    "n": 15,
+    "e": 87,
+    "energia": 3.21662157829,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379465,
+    "memory_kb": 3816
+,
+    {
+    "id": 332,
+    "n": 15,
+    "e": 87,
+    "energia": 3.66478605481,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363525,
+    "memory_kb": 3816
+,
+    {
+    "id": 333,
+    "n": 15,
+    "e": 87,
+    "energia": 4.02039739664,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354588,
+    "memory_kb": 3816
+,
+    {
+    "id": 334,
+    "n": 15,
+    "e": 87,
+    "energia": 3.24981647482,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359387,
+    "memory_kb": 3816
+,
+    {
+    "id": 335,
+    "n": 15,
+    "e": 87,
+    "energia": 4.27599582437,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379615,
+    "memory_kb": 3816
+,
+    {
+    "id": 336,
+    "n": 15,
+    "e": 87,
+    "energia": 3.27084943699,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359176,
+    "memory_kb": 3816
+,
+    {
+    "id": 337,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50357202534,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364076,
+    "memory_kb": 3816
+,
+    {
+    "id": 338,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81557579149,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382581,
+    "memory_kb": 3816
+,
+    {
+    "id": 339,
+    "n": 15,
+    "e": 87,
+    "energia": 2.93946865107,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361421,
+    "memory_kb": 3816
+,
+    {
+    "id": 340,
+    "n": 15,
+    "e": 87,
+    "energia": 4.65528658385,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380988,
+    "memory_kb": 3816
+,
+    {
+    "id": 341,
+    "n": 15,
+    "e": 87,
+    "energia": 3.56912696046,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381088,
+    "memory_kb": 3816
+,
+    {
+    "id": 342,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30304806874,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.360149,
+    "memory_kb": 3816
+,
+    {
+    "id": 343,
+    "n": 15,
+    "e": 87,
+    "energia": 3.19123077466,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.360319,
+    "memory_kb": 3816
+,
+    {
+    "id": 344,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16811378047,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357624,
+    "memory_kb": 3816
+,
+    {
+    "id": 345,
+    "n": 15,
+    "e": 87,
+    "energia": 3.69326681386,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.355991,
+    "memory_kb": 3816
+,
+    {
+    "id": 346,
+    "n": 15,
+    "e": 87,
+    "energia": 3.4303737444,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384123,
+    "memory_kb": 3816
+,
+    {
+    "id": 347,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45722780004,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.321746,
+    "memory_kb": 3816
+,
+    {
+    "id": 348,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39622223816,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358455,
+    "memory_kb": 3816
+,
+    {
+    "id": 349,
+    "n": 15,
+    "e": 87,
+    "energia": 2.78800452296,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361812,
+    "memory_kb": 3816
+,
+    {
+    "id": 350,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8419484592,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397489,
+    "memory_kb": 3816
+,
+    {
+    "id": 351,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62742447808,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357664,
+    "memory_kb": 3816
+,
+    {
+    "id": 352,
+    "n": 15,
+    "e": 87,
+    "energia": 3.11834638478,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370198,
+    "memory_kb": 3816
+,
+    {
+    "id": 353,
+    "n": 15,
+    "e": 87,
+    "energia": 4.52226270148,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390436,
+    "memory_kb": 3816
+,
+    {
+    "id": 354,
+    "n": 15,
+    "e": 87,
+    "energia": 3.61503315703,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.371851,
+    "memory_kb": 3816
+,
+    {
+    "id": 355,
+    "n": 15,
+    "e": 87,
+    "energia": 4.68879920091,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.442614,
+    "memory_kb": 3816
+,
+    {
+    "id": 356,
+    "n": 15,
+    "e": 87,
+    "energia": 3.60244633087,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38741,
+    "memory_kb": 3816
+,
+    {
+    "id": 357,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00468107892,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.484232,
+    "memory_kb": 3816
+,
+    {
+    "id": 358,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05105958795,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.521302,
+    "memory_kb": 3816
+,
+    {
+    "id": 359,
+    "n": 15,
+    "e": 87,
+    "energia": 3.60545244843,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.577799,
+    "memory_kb": 3816
+,
+    {
+    "id": 360,
+    "n": 15,
+    "e": 87,
+    "energia": 2.04196407421,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.500994,
+    "memory_kb": 3816
+,
+    {
+    "id": 361,
+    "n": 15,
+    "e": 87,
+    "energia": 3.67026328202,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.404181,
+    "memory_kb": 3816
+,
+    {
+    "id": 362,
+    "n": 15,
+    "e": 87,
+    "energia": 3.4375436598,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.484012,
+    "memory_kb": 3816
+,
+    {
+    "id": 363,
+    "n": 15,
+    "e": 87,
+    "energia": 3.05042734874,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.315895,
+    "memory_kb": 3816
+,
+    {
+    "id": 364,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43638600056,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389384,
+    "memory_kb": 3816
+,
+    {
+    "id": 365,
+    "n": 15,
+    "e": 87,
+    "energia": 4.42665859614,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383081,
+    "memory_kb": 3816
+,
+    {
+    "id": 366,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76840121263,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388772,
+    "memory_kb": 3816
+,
+    {
+    "id": 367,
+    "n": 15,
+    "e": 87,
+    "energia": 3.56916223272,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363896,
+    "memory_kb": 3816
+,
+    {
+    "id": 368,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6792759535,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394083,
+    "memory_kb": 3816
+,
+    {
+    "id": 369,
+    "n": 15,
+    "e": 87,
+    "energia": 3.90296004032,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380767,
+    "memory_kb": 3816
+,
+    {
+    "id": 370,
+    "n": 15,
+    "e": 87,
+    "energia": 3.69141625842,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388783,
+    "memory_kb": 3816
+,
+    {
+    "id": 371,
+    "n": 15,
+    "e": 87,
+    "energia": 2.32389480064,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.319782,
+    "memory_kb": 3816
+,
+    {
+    "id": 372,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50230708192,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374656,
+    "memory_kb": 3816
+,
+    {
+    "id": 373,
+    "n": 15,
+    "e": 87,
+    "energia": 3.32796192464,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359347,
+    "memory_kb": 3816
+,
+    {
+    "id": 374,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43331745738,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385135,
+    "memory_kb": 3816
+,
+    {
+    "id": 375,
+    "n": 15,
+    "e": 87,
+    "energia": 2.92769877454,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.315364,
+    "memory_kb": 3816
+,
+    {
+    "id": 376,
+    "n": 15,
+    "e": 87,
+    "energia": 3.57150652702,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378733,
+    "memory_kb": 3816
+,
+    {
+    "id": 377,
+    "n": 15,
+    "e": 87,
+    "energia": 4.27299431075,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396467,
+    "memory_kb": 3816
+,
+    {
+    "id": 378,
+    "n": 15,
+    "e": 87,
+    "energia": 4.09903156478,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382752,
+    "memory_kb": 3816
+,
+    {
+    "id": 379,
+    "n": 15,
+    "e": 87,
+    "energia": 4.03928524386,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384785,
+    "memory_kb": 3816
+,
+    {
+    "id": 380,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94955512111,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36081,
+    "memory_kb": 3816
+,
+    {
+    "id": 381,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42569323876,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377251,
+    "memory_kb": 3816
+,
+    {
+    "id": 382,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46623572648,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385146,
+    "memory_kb": 3816
+,
+    {
+    "id": 383,
+    "n": 15,
+    "e": 87,
+    "energia": 3.64438521623,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36045,
+    "memory_kb": 3816
+,
+    {
+    "id": 384,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07474780619,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36638,
+    "memory_kb": 3816
+,
+    {
+    "id": 385,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49991993478,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.366982,
+    "memory_kb": 3816
+,
+    {
+    "id": 386,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73438224671,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384485,
+    "memory_kb": 3816
+,
+    {
+    "id": 387,
+    "n": 15,
+    "e": 87,
+    "energia": 3.28556809939,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377351,
+    "memory_kb": 3816
+,
+    {
+    "id": 388,
+    "n": 15,
+    "e": 87,
+    "energia": 3.01457513692,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.360469,
+    "memory_kb": 3816
+,
+    {
+    "id": 389,
+    "n": 15,
+    "e": 87,
+    "energia": 3.53413287494,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358315,
+    "memory_kb": 3816
+,
+    {
+    "id": 390,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48749212357,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385827,
+    "memory_kb": 3816
+,
+    {
+    "id": 391,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43909304213,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361661,
+    "memory_kb": 3816
+,
+    {
+    "id": 392,
+    "n": 15,
+    "e": 87,
+    "energia": 4.3514951497,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.433387,
+    "memory_kb": 3816
+,
+    {
+    "id": 393,
+    "n": 15,
+    "e": 87,
+    "energia": 3.61794874211,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.538124,
+    "memory_kb": 3816
+,
+    {
+    "id": 394,
+    "n": 15,
+    "e": 87,
+    "energia": 2.54693347681,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.439108,
+    "memory_kb": 3816
+,
+    {
+    "id": 395,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00983789526,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.502056,
+    "memory_kb": 3816
+,
+    {
+    "id": 396,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6586402981,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.482529,
+    "memory_kb": 3816
+,
+    {
+    "id": 397,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58255663839,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.627903,
+    "memory_kb": 3816
+,
+    {
+    "id": 398,
+    "n": 15,
+    "e": 87,
+    "energia": 3.13388756145,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.57292,
+    "memory_kb": 3816
+,
+    {
+    "id": 399,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30492066774,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.521022,
+    "memory_kb": 3816
+,
+    {
+    "id": 400,
+    "n": 15,
+    "e": 87,
+    "energia": 3.68167441428,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.604489,
+    "memory_kb": 3816
+,
+    {
+    "id": 401,
+    "n": 15,
+    "e": 87,
+    "energia": 4.59888160214,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.467902,
+    "memory_kb": 3816
+,
+    {
+    "id": 402,
+    "n": 15,
+    "e": 87,
+    "energia": 3.51123481409,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.425141,
+    "memory_kb": 3816
+,
+    {
+    "id": 403,
+    "n": 15,
+    "e": 87,
+    "energia": 3.71407305633,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.415133,
+    "memory_kb": 3816
+,
+    {
+    "id": 404,
+    "n": 15,
+    "e": 87,
+    "energia": 3.53311621089,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395245,
+    "memory_kb": 3816
+,
+    {
+    "id": 405,
+    "n": 15,
+    "e": 87,
+    "energia": 3.11522726921,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388472,
+    "memory_kb": 3816
+,
+    {
+    "id": 406,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13257987044,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393982,
+    "memory_kb": 3816
+,
+    {
+    "id": 407,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05096287859,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39323,
+    "memory_kb": 3816
+,
+    {
+    "id": 408,
+    "n": 15,
+    "e": 87,
+    "energia": 3.72883383104,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399432,
+    "memory_kb": 3816
+,
+    {
+    "id": 409,
+    "n": 15,
+    "e": 87,
+    "energia": 2.62010422948,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.322798,
+    "memory_kb": 3816
+,
+    {
+    "id": 410,
+    "n": 15,
+    "e": 87,
+    "energia": 2.78409482997,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361251,
+    "memory_kb": 3816
+,
+    {
+    "id": 411,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94034557149,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369937,
+    "memory_kb": 3816
+,
+    {
+    "id": 412,
+    "n": 15,
+    "e": 87,
+    "energia": 4.59987632936,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396968,
+    "memory_kb": 3816
+,
+    {
+    "id": 413,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73750015295,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382971,
+    "memory_kb": 3816
+,
+    {
+    "id": 414,
+    "n": 15,
+    "e": 87,
+    "energia": 3.66374631479,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.333027,
+    "memory_kb": 3816
+,
+    {
+    "id": 415,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45537812073,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363886,
+    "memory_kb": 3816
+,
+    {
+    "id": 416,
+    "n": 15,
+    "e": 87,
+    "energia": 3.54242982025,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359808,
+    "memory_kb": 3816
+,
+    {
+    "id": 417,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6303619884,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.404843,
+    "memory_kb": 3816
+,
+    {
+    "id": 418,
+    "n": 15,
+    "e": 87,
+    "energia": 3.90763424047,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380307,
+    "memory_kb": 3816
+,
+    {
+    "id": 419,
+    "n": 15,
+    "e": 87,
+    "energia": 3.25750131281,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364727,
+    "memory_kb": 3816
+,
+    {
+    "id": 420,
+    "n": 15,
+    "e": 87,
+    "energia": 3.03963204184,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.337967,
+    "memory_kb": 3816
+,
+    {
+    "id": 421,
+    "n": 15,
+    "e": 87,
+    "energia": 3.98831761848,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381178,
+    "memory_kb": 3816
+,
+    {
+    "id": 422,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49907093908,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364427,
+    "memory_kb": 3816
+,
+    {
+    "id": 423,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45598826527,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362092,
+    "memory_kb": 3816
+,
+    {
+    "id": 424,
+    "n": 15,
+    "e": 87,
+    "energia": 3.05662969849,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381479,
+    "memory_kb": 3816
+,
+    {
+    "id": 425,
+    "n": 15,
+    "e": 87,
+    "energia": 3.11333499582,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367953,
+    "memory_kb": 3816
+,
+    {
+    "id": 426,
+    "n": 15,
+    "e": 87,
+    "energia": 3.74012029734,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38207,
+    "memory_kb": 3816
+,
+    {
+    "id": 427,
+    "n": 15,
+    "e": 87,
+    "energia": 3.01989116927,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384414,
+    "memory_kb": 3816
+,
+    {
+    "id": 428,
+    "n": 15,
+    "e": 87,
+    "energia": 4.19938318279,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38767,
+    "memory_kb": 3816
+,
+    {
+    "id": 429,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65749279994,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379776,
+    "memory_kb": 3816
+,
+    {
+    "id": 430,
+    "n": 15,
+    "e": 87,
+    "energia": 4.44840610782,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390997,
+    "memory_kb": 3816
+,
+    {
+    "id": 431,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17426708303,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.511864,
+    "memory_kb": 3816
+,
+    {
+    "id": 432,
+    "n": 15,
+    "e": 87,
+    "energia": 2.70745859685,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.556769,
+    "memory_kb": 3816
+,
+    {
+    "id": 433,
+    "n": 15,
+    "e": 87,
+    "energia": 3.95950669498,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.538745,
+    "memory_kb": 3816
+,
+    {
+    "id": 434,
+    "n": 15,
+    "e": 87,
+    "energia": 4.35232540394,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.579061,
+    "memory_kb": 3816
+,
+    {
+    "id": 435,
+    "n": 15,
+    "e": 87,
+    "energia": 3.67751773607,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.64241,
+    "memory_kb": 3816
+,
+    {
+    "id": 436,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8713655632,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.606743,
+    "memory_kb": 3816
+,
+    {
+    "id": 437,
+    "n": 15,
+    "e": 87,
+    "energia": 3.0244505004,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.574503,
+    "memory_kb": 3816
+,
+    {
+    "id": 438,
+    "n": 15,
+    "e": 87,
+    "energia": 4.20773972695,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.45617,
+    "memory_kb": 3816
+,
+    {
+    "id": 439,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82874706629,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.432756,
+    "memory_kb": 3816
+,
+    {
+    "id": 440,
+    "n": 15,
+    "e": 87,
+    "energia": 4.03565708186,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397378,
+    "memory_kb": 3816
+,
+    {
+    "id": 441,
+    "n": 15,
+    "e": 87,
+    "energia": 2.34178492579,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.316546,
+    "memory_kb": 3816
+,
+    {
+    "id": 442,
+    "n": 15,
+    "e": 87,
+    "energia": 4.59828109869,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.387169,
+    "memory_kb": 3816
+,
+    {
+    "id": 443,
+    "n": 15,
+    "e": 87,
+    "energia": 3.05662421806,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.343958,
+    "memory_kb": 3816
+,
+    {
+    "id": 444,
+    "n": 15,
+    "e": 87,
+    "energia": 3.22941216676,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369737,
+    "memory_kb": 3816
+,
+    {
+    "id": 445,
+    "n": 15,
+    "e": 87,
+    "energia": 4.33669680821,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381549,
+    "memory_kb": 3816
+,
+    {
+    "id": 446,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58053020465,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379134,
+    "memory_kb": 3816
+,
+    {
+    "id": 447,
+    "n": 15,
+    "e": 87,
+    "energia": 3.59618589378,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375948,
+    "memory_kb": 3816
+,
+    {
+    "id": 448,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79745646662,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.533455,
+    "memory_kb": 3816
+,
+    {
+    "id": 449,
+    "n": 15,
+    "e": 87,
+    "energia": 3.99891514033,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.483601,
+    "memory_kb": 3816
+,
+    {
+    "id": 450,
+    "n": 15,
+    "e": 87,
+    "energia": 3.04660174349,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380757,
+    "memory_kb": 3816
+,
+    {
+    "id": 451,
+    "n": 15,
+    "e": 87,
+    "energia": 3.92590523403,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388231,
+    "memory_kb": 3816
+,
+    {
+    "id": 452,
+    "n": 15,
+    "e": 87,
+    "energia": 3.11222390986,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383573,
+    "memory_kb": 3816
+,
+    {
+    "id": 453,
+    "n": 15,
+    "e": 87,
+    "energia": 4.01102336476,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358144,
+    "memory_kb": 3816
+,
+    {
+    "id": 454,
+    "n": 15,
+    "e": 87,
+    "energia": 3.23240204813,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388833,
+    "memory_kb": 3816
+,
+    {
+    "id": 455,
+    "n": 15,
+    "e": 87,
+    "energia": 3.06425772276,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384585,
+    "memory_kb": 3816
+,
+    {
+    "id": 456,
+    "n": 15,
+    "e": 87,
+    "energia": 3.13983567214,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384915,
+    "memory_kb": 3816
+,
+    {
+    "id": 457,
+    "n": 15,
+    "e": 87,
+    "energia": 3.74689935922,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38223,
+    "memory_kb": 3816
+,
+    {
+    "id": 458,
+    "n": 15,
+    "e": 87,
+    "energia": 4.11383029097,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380367,
+    "memory_kb": 3816
+,
+    {
+    "id": 459,
+    "n": 15,
+    "e": 87,
+    "energia": 3.24397760828,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365148,
+    "memory_kb": 3816
+,
+    {
+    "id": 460,
+    "n": 15,
+    "e": 87,
+    "energia": 3.2618412441,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357132,
+    "memory_kb": 3816
+,
+    {
+    "id": 461,
+    "n": 15,
+    "e": 87,
+    "energia": 3.15958879724,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357573,
+    "memory_kb": 3816
+,
+    {
+    "id": 462,
+    "n": 15,
+    "e": 87,
+    "energia": 3.91626293199,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361551,
+    "memory_kb": 3816
+,
+    {
+    "id": 463,
+    "n": 15,
+    "e": 87,
+    "energia": 4.01267409274,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378213,
+    "memory_kb": 3816
+,
+    {
+    "id": 464,
+    "n": 15,
+    "e": 87,
+    "energia": 2.4572395634,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.31312,
+    "memory_kb": 3816
+,
+    {
+    "id": 465,
+    "n": 15,
+    "e": 87,
+    "energia": 3.71280248841,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386448,
+    "memory_kb": 3816
+,
+    {
+    "id": 466,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6561729771,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378483,
+    "memory_kb": 3816
+,
+    {
+    "id": 467,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30369073349,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382961,
+    "memory_kb": 3816
+,
+    {
+    "id": 468,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10799918303,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359718,
+    "memory_kb": 3816
+,
+    {
+    "id": 469,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41614484003,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357704,
+    "memory_kb": 3816
+,
+    {
+    "id": 470,
+    "n": 15,
+    "e": 87,
+    "energia": 4.2507612053,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396858,
+    "memory_kb": 3816
+,
+    {
+    "id": 471,
+    "n": 15,
+    "e": 87,
+    "energia": 4.30596153994,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.409221,
+    "memory_kb": 3816
+,
+    {
+    "id": 472,
+    "n": 15,
+    "e": 87,
+    "energia": 3.91537519652,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.54129,
+    "memory_kb": 3816
+,
+    {
+    "id": 473,
+    "n": 15,
+    "e": 87,
+    "energia": 3.01634724748,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400965,
+    "memory_kb": 3816
+,
+    {
+    "id": 474,
+    "n": 15,
+    "e": 87,
+    "energia": 3.97461934218,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.493229,
+    "memory_kb": 3816
+,
+    {
+    "id": 475,
+    "n": 15,
+    "e": 87,
+    "energia": 2.84398889591,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.489472,
+    "memory_kb": 3816
+,
+    {
+    "id": 476,
+    "n": 15,
+    "e": 87,
+    "energia": 3.66913677151,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.412838,
+    "memory_kb": 3816
+,
+    {
+    "id": 477,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13032518366,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.556779,
+    "memory_kb": 3816
+,
+    {
+    "id": 478,
+    "n": 15,
+    "e": 87,
+    "energia": 3.00599810354,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.539757,
+    "memory_kb": 3816
+,
+    {
+    "id": 479,
+    "n": 15,
+    "e": 87,
+    "energia": 3.34638064188,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.593438,
+    "memory_kb": 3816
+,
+    {
+    "id": 480,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8583336871,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.54134,
+    "memory_kb": 3816
+,
+    {
+    "id": 481,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17787619524,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.417166,
+    "memory_kb": 3816
+,
+    {
+    "id": 482,
+    "n": 15,
+    "e": 87,
+    "energia": 2.85502192143,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.345171,
+    "memory_kb": 3816
+,
+    {
+    "id": 483,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02029124417,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393121,
+    "memory_kb": 3816
+,
+    {
+    "id": 484,
+    "n": 15,
+    "e": 87,
+    "energia": 3.26523313657,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359397,
+    "memory_kb": 3816
+,
+    {
+    "id": 485,
+    "n": 15,
+    "e": 87,
+    "energia": 2.87990878613,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36627,
+    "memory_kb": 3816
+,
+    {
+    "id": 486,
+    "n": 15,
+    "e": 87,
+    "energia": 3.70853102276,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36099,
+    "memory_kb": 3816
+,
+    {
+    "id": 487,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75071058548,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388943,
+    "memory_kb": 3816
+,
+    {
+    "id": 488,
+    "n": 15,
+    "e": 87,
+    "energia": 3.071500179,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361882,
+    "memory_kb": 3816
+,
+    {
+    "id": 489,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35023148286,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.360329,
+    "memory_kb": 3816
+,
+    {
+    "id": 490,
+    "n": 15,
+    "e": 87,
+    "energia": 4.09788100916,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389043,
+    "memory_kb": 3816
+,
+    {
+    "id": 491,
+    "n": 15,
+    "e": 87,
+    "energia": 3.98982836951,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.380307,
+    "memory_kb": 3816
+,
+    {
+    "id": 492,
+    "n": 15,
+    "e": 87,
+    "energia": 3.22462827063,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364266,
+    "memory_kb": 3816
+,
+    {
+    "id": 493,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94964847053,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365318,
+    "memory_kb": 3816
+,
+    {
+    "id": 494,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41373533391,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.357594,
+    "memory_kb": 3816
+,
+    {
+    "id": 495,
+    "n": 15,
+    "e": 87,
+    "energia": 3.64785572941,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361311,
+    "memory_kb": 3816
+,
+    {
+    "id": 496,
+    "n": 15,
+    "e": 87,
+    "energia": 4.01868069383,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384194,
+    "memory_kb": 3816
+,
+    {
+    "id": 497,
+    "n": 15,
+    "e": 87,
+    "energia": 3.95541862091,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382621,
+    "memory_kb": 3816
+,
+    {
+    "id": 498,
+    "n": 15,
+    "e": 87,
+    "energia": 2.60247561152,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385546,
+    "memory_kb": 3816
+,
+    {
+    "id": 499,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17955486817,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.480846,
+    "memory_kb": 3816
+,
+    {
+    "id": 500,
+    "n": 15,
+    "e": 87,
+    "energia": 4.42082141414,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.455258,
+    "memory_kb": 3816
+,
+    {
+    "id": 501,
+    "n": 15,
+    "e": 87,
+    "energia": 3.66566828702,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.405644,
+    "memory_kb": 3816
+,
+    {
+    "id": 502,
+    "n": 15,
+    "e": 87,
+    "energia": 3.12371568806,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390185,
+    "memory_kb": 3816
+,
+    {
+    "id": 503,
+    "n": 15,
+    "e": 87,
+    "energia": 2.76303379787,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365238,
+    "memory_kb": 3816
+,
+    {
+    "id": 504,
+    "n": 15,
+    "e": 87,
+    "energia": 3.04635798422,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.315073,
+    "memory_kb": 3816
+,
+    {
+    "id": 505,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73005044301,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364978,
+    "memory_kb": 3816
+,
+    {
+    "id": 506,
+    "n": 15,
+    "e": 87,
+    "energia": 3.97548187472,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356772,
+    "memory_kb": 3816
+,
+    {
+    "id": 507,
+    "n": 15,
+    "e": 87,
+    "energia": 3.40872455864,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.358866,
+    "memory_kb": 3816
+,
+    {
+    "id": 508,
+    "n": 15,
+    "e": 87,
+    "energia": 2.92239073703,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.338608,
+    "memory_kb": 3816
+,
+    {
+    "id": 509,
+    "n": 15,
+    "e": 87,
+    "energia": 3.25637853825,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359357,
+    "memory_kb": 3816
+,
+    {
+    "id": 510,
+    "n": 15,
+    "e": 87,
+    "energia": 3.5938923512,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385166,
+    "memory_kb": 3816
+,
+    {
+    "id": 511,
+    "n": 15,
+    "e": 87,
+    "energia": 2.63222733509,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.41434,
+    "memory_kb": 3816
+,
+    {
+    "id": 512,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73053378571,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.5042,
+    "memory_kb": 3816
+,
+    {
+    "id": 513,
+    "n": 15,
+    "e": 87,
+    "energia": 3.37607082559,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.446912,
+    "memory_kb": 3816
+,
+    {
+    "id": 514,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82521170508,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.470086,
+    "memory_kb": 3816
+,
+    {
+    "id": 515,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50873810358,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.451471,
+    "memory_kb": 3816
+,
+    {
+    "id": 516,
+    "n": 15,
+    "e": 87,
+    "energia": 2.65435636608,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.517385,
+    "memory_kb": 3816
+,
+    {
+    "id": 517,
+    "n": 15,
+    "e": 87,
+    "energia": 3.63663650411,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.426273,
+    "memory_kb": 3816
+,
+    {
+    "id": 518,
+    "n": 15,
+    "e": 87,
+    "energia": 2.74768275493,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400805,
+    "memory_kb": 3816
+,
+    {
+    "id": 519,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31985769956,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374245,
+    "memory_kb": 3816
+,
+    {
+    "id": 520,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41219311886,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386879,
+    "memory_kb": 3816
+,
+    {
+    "id": 521,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62554955552,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394985,
+    "memory_kb": 3816
+,
+    {
+    "id": 522,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94552954149,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393321,
+    "memory_kb": 3816
+,
+    {
+    "id": 523,
+    "n": 15,
+    "e": 87,
+    "energia": 2.96774549122,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385025,
+    "memory_kb": 3816
+,
+    {
+    "id": 524,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31690227622,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.407277,
+    "memory_kb": 3816
+,
+    {
+    "id": 525,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48641361534,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.455789,
+    "memory_kb": 3816
+,
+    {
+    "id": 526,
+    "n": 15,
+    "e": 87,
+    "energia": 2.90885705902,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.459216,
+    "memory_kb": 3816
+,
+    {
+    "id": 527,
+    "n": 15,
+    "e": 87,
+    "energia": 3.70184619714,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.449577,
+    "memory_kb": 3816
+,
+    {
+    "id": 528,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76985207145,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.392139,
+    "memory_kb": 3816
+,
+    {
+    "id": 529,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41111087056,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391808,
+    "memory_kb": 3816
+,
+    {
+    "id": 530,
+    "n": 15,
+    "e": 87,
+    "energia": 2.67074428867,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359758,
+    "memory_kb": 3816
+,
+    {
+    "id": 531,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44645102981,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388773,
+    "memory_kb": 3816
+,
+    {
+    "id": 532,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62016168513,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384344,
+    "memory_kb": 3816
+,
+    {
+    "id": 533,
+    "n": 15,
+    "e": 87,
+    "energia": 3.21115539951,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.338508,
+    "memory_kb": 3816
+,
+    {
+    "id": 534,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58549198292,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389193,
+    "memory_kb": 3816
+,
+    {
+    "id": 535,
+    "n": 15,
+    "e": 87,
+    "energia": 2.7290045223,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.360509,
+    "memory_kb": 3816
+,
+    {
+    "id": 536,
+    "n": 15,
+    "e": 87,
+    "energia": 3.32596355642,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.359627,
+    "memory_kb": 3816
+,
+    {
+    "id": 537,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41059441387,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38754,
+    "memory_kb": 3816
+,
+    {
+    "id": 538,
+    "n": 15,
+    "e": 87,
+    "energia": 3.18001308721,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36076,
+    "memory_kb": 3816
+,
+    {
+    "id": 539,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10971920077,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367292,
+    "memory_kb": 3816
+,
+    {
+    "id": 540,
+    "n": 15,
+    "e": 87,
+    "energia": 4.34317274783,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385376,
+    "memory_kb": 3816
+,
+    {
+    "id": 541,
+    "n": 15,
+    "e": 87,
+    "energia": 3.78727505938,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382481,
+    "memory_kb": 3816
+,
+    {
+    "id": 542,
+    "n": 15,
+    "e": 87,
+    "energia": 2.95625669504,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.321857,
+    "memory_kb": 3816
+,
+    {
+    "id": 543,
+    "n": 15,
+    "e": 87,
+    "energia": 3.83125663543,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.3821,
+    "memory_kb": 3816
+,
+    {
+    "id": 544,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42798489961,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382952,
+    "memory_kb": 3816
+,
+    {
+    "id": 545,
+    "n": 15,
+    "e": 87,
+    "energia": 4.09229254873,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385496,
+    "memory_kb": 3816
+,
+    {
+    "id": 546,
+    "n": 15,
+    "e": 87,
+    "energia": 3.85125769457,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362583,
+    "memory_kb": 3816
+,
+    {
+    "id": 547,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42111591878,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364787,
+    "memory_kb": 3816
+,
+    {
+    "id": 548,
+    "n": 15,
+    "e": 87,
+    "energia": 2.92676529541,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362684,
+    "memory_kb": 3816
+,
+    {
+    "id": 549,
+    "n": 15,
+    "e": 87,
+    "energia": 3.5921542617,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363334,
+    "memory_kb": 3816
+,
+    {
+    "id": 550,
+    "n": 15,
+    "e": 87,
+    "energia": 4.25086381069,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388021,
+    "memory_kb": 3816
+,
+    {
+    "id": 551,
+    "n": 15,
+    "e": 87,
+    "energia": 2.94204384565,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390496,
+    "memory_kb": 3816
+,
+    {
+    "id": 552,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52568705501,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.475446,
+    "memory_kb": 3816
+,
+    {
+    "id": 553,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00010509791,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.496346,
+    "memory_kb": 3816
+,
+    {
+    "id": 554,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50893486781,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.50418,
+    "memory_kb": 3816
+,
+    {
+    "id": 555,
+    "n": 15,
+    "e": 87,
+    "energia": 2.98404123716,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.548584,
+    "memory_kb": 3816
+,
+    {
+    "id": 556,
+    "n": 15,
+    "e": 87,
+    "energia": 3.68471439961,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.553603,
+    "memory_kb": 3816
+,
+    {
+    "id": 557,
+    "n": 15,
+    "e": 87,
+    "energia": 3.15553458494,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.539076,
+    "memory_kb": 3816
+,
+    {
+    "id": 558,
+    "n": 15,
+    "e": 87,
+    "energia": 2.80397026191,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.481617,
+    "memory_kb": 3816
+,
+    {
+    "id": 559,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87356754307,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.471578,
+    "memory_kb": 3816
+,
+    {
+    "id": 560,
+    "n": 15,
+    "e": 87,
+    "energia": 3.11392771631,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.446291,
+    "memory_kb": 3816
+,
+    {
+    "id": 561,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58588922535,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.508358,
+    "memory_kb": 3816
+,
+    {
+    "id": 562,
+    "n": 15,
+    "e": 87,
+    "energia": 3.15906700302,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.437615,
+    "memory_kb": 3816
+,
+    {
+    "id": 563,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49067014355,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402648,
+    "memory_kb": 3816
+,
+    {
+    "id": 564,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58662947051,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367202,
+    "memory_kb": 3816
+,
+    {
+    "id": 565,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62556100901,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385346,
+    "memory_kb": 3816
+,
+    {
+    "id": 566,
+    "n": 15,
+    "e": 87,
+    "energia": 4.37712297975,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388442,
+    "memory_kb": 3816
+,
+    {
+    "id": 567,
+    "n": 15,
+    "e": 87,
+    "energia": 2.75618995595,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37185,
+    "memory_kb": 3816
+,
+    {
+    "id": 568,
+    "n": 15,
+    "e": 87,
+    "energia": 3.08539136528,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37147,
+    "memory_kb": 3816
+,
+    {
+    "id": 569,
+    "n": 15,
+    "e": 87,
+    "energia": 4.08493018577,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389814,
+    "memory_kb": 3816
+,
+    {
+    "id": 570,
+    "n": 15,
+    "e": 87,
+    "energia": 3.04026876908,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.365068,
+    "memory_kb": 3816
+,
+    {
+    "id": 571,
+    "n": 15,
+    "e": 87,
+    "energia": 3.22347590089,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.318209,
+    "memory_kb": 3816
+,
+    {
+    "id": 572,
+    "n": 15,
+    "e": 87,
+    "energia": 3.78460850591,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372843,
+    "memory_kb": 3816
+,
+    {
+    "id": 573,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81501363943,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.427125,
+    "memory_kb": 3816
+,
+    {
+    "id": 574,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79415072783,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386378,
+    "memory_kb": 3816
+,
+    {
+    "id": 575,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48599258867,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370187,
+    "memory_kb": 3816
+,
+    {
+    "id": 576,
+    "n": 15,
+    "e": 87,
+    "energia": 4.08621423561,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388522,
+    "memory_kb": 3816
+,
+    {
+    "id": 577,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42872926289,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.325012,
+    "memory_kb": 3816
+,
+    {
+    "id": 578,
+    "n": 15,
+    "e": 87,
+    "energia": 3.99961871631,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.362684,
+    "memory_kb": 3816
+,
+    {
+    "id": 579,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79816604858,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38697,
+    "memory_kb": 3816
+,
+    {
+    "id": 580,
+    "n": 15,
+    "e": 87,
+    "energia": 3.1752121976,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367272,
+    "memory_kb": 3816
+,
+    {
+    "id": 581,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43966858968,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361341,
+    "memory_kb": 3816
+,
+    {
+    "id": 582,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42537564455,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.387069,
+    "memory_kb": 3816
+,
+    {
+    "id": 583,
+    "n": 15,
+    "e": 87,
+    "energia": 4.14969285164,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396036,
+    "memory_kb": 3816
+,
+    {
+    "id": 584,
+    "n": 15,
+    "e": 87,
+    "energia": 2.80540880274,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.319252,
+    "memory_kb": 3816
+,
+    {
+    "id": 585,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7550116393,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393081,
+    "memory_kb": 3816
+,
+    {
+    "id": 586,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39010938972,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.410824,
+    "memory_kb": 3816
+,
+    {
+    "id": 587,
+    "n": 15,
+    "e": 87,
+    "energia": 3.34738231555,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363756,
+    "memory_kb": 3816
+,
+    {
+    "id": 588,
+    "n": 15,
+    "e": 87,
+    "energia": 3.14224193598,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.371871,
+    "memory_kb": 3816
+,
+    {
+    "id": 589,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89452023067,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.361581,
+    "memory_kb": 3816
+,
+    {
+    "id": 590,
+    "n": 15,
+    "e": 87,
+    "energia": 2.99397256052,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.414942,
+    "memory_kb": 3816
+,
+    {
+    "id": 591,
+    "n": 15,
+    "e": 87,
+    "energia": 3.17151768845,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.49341,
+    "memory_kb": 3816
+,
+    {
+    "id": 592,
+    "n": 15,
+    "e": 87,
+    "energia": 4.25079491971,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.595411,
+    "memory_kb": 3816
+,
+    {
+    "id": 593,
+    "n": 15,
+    "e": 87,
+    "energia": 4.03982871258,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.614889,
+    "memory_kb": 3816
+,
+    {
+    "id": 594,
+    "n": 15,
+    "e": 87,
+    "energia": 2.73998937508,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.558914,
+    "memory_kb": 3816
+,
+    {
+    "id": 595,
+    "n": 15,
+    "e": 87,
+    "energia": 3.84995176129,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.563783,
+    "memory_kb": 3816
+,
+    {
+    "id": 596,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44136451158,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.5517,
+    "memory_kb": 3816
+,
+    {
+    "id": 597,
+    "n": 15,
+    "e": 87,
+    "energia": 3.97996608463,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.487358,
+    "memory_kb": 3816
+,
+    {
+    "id": 598,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73192479562,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.509941,
+    "memory_kb": 3816
+,
+    {
+    "id": 599,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33738564975,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.585634,
+    "memory_kb": 3816
+,
+    {
+    "id": 600,
+    "n": 15,
+    "e": 87,
+    "energia": 3.17340871183,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.433497,
+    "memory_kb": 3816
+,
+    {
+    "id": 601,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43699221688,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.441792,
+    "memory_kb": 3816
+,
+    {
+    "id": 602,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02279170898,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400334,
+    "memory_kb": 3816
+,
+    {
+    "id": 603,
+    "n": 15,
+    "e": 87,
+    "energia": 2.98744105877,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.412637,
+    "memory_kb": 3816
+,
+    {
+    "id": 604,
+    "n": 15,
+    "e": 87,
+    "energia": 4.38174674042,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.479003,
+    "memory_kb": 3816
+,
+    {
+    "id": 605,
+    "n": 15,
+    "e": 87,
+    "energia": 2.90919799262,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386869,
+    "memory_kb": 3816
+,
+    {
+    "id": 606,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58497387112,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381178,
+    "memory_kb": 3816
+,
+    {
+    "id": 607,
+    "n": 15,
+    "e": 87,
+    "energia": 3.88497994963,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388341,
+    "memory_kb": 3816
+,
+    {
+    "id": 608,
+    "n": 15,
+    "e": 87,
+    "energia": 3.12406447481,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.343177,
+    "memory_kb": 3816
+,
+    {
+    "id": 609,
+    "n": 15,
+    "e": 87,
+    "energia": 3.5071129304,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374937,
+    "memory_kb": 3816
+,
+    {
+    "id": 610,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45090833064,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.410564,
+    "memory_kb": 3816
+,
+    {
+    "id": 611,
+    "n": 15,
+    "e": 87,
+    "energia": 4.11412983702,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.373203,
+    "memory_kb": 3816
+,
+    {
+    "id": 612,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00369900663,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385566,
+    "memory_kb": 3816
+,
+    {
+    "id": 613,
+    "n": 15,
+    "e": 87,
+    "energia": 2.12111780078,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364707,
+    "memory_kb": 3816
+,
+    {
+    "id": 614,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49572229792,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372272,
+    "memory_kb": 3816
+,
+    {
+    "id": 615,
+    "n": 15,
+    "e": 87,
+    "energia": 3.13931482145,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389644,
+    "memory_kb": 3816
+,
+    {
+    "id": 616,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16501123989,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391087,
+    "memory_kb": 3816
+,
+    {
+    "id": 617,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75982384568,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388392,
+    "memory_kb": 3816
+,
+    {
+    "id": 618,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8123820052,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386138,
+    "memory_kb": 3816
+,
+    {
+    "id": 619,
+    "n": 15,
+    "e": 87,
+    "energia": 2.70724374288,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.368264,
+    "memory_kb": 3816
+,
+    {
+    "id": 620,
+    "n": 15,
+    "e": 87,
+    "energia": 3.96411900177,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39282,
+    "memory_kb": 3816
+,
+    {
+    "id": 621,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47937269272,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.384465,
+    "memory_kb": 3816
+,
+    {
+    "id": 622,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75978523056,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391858,
+    "memory_kb": 3816
+,
+    {
+    "id": 623,
+    "n": 15,
+    "e": 87,
+    "energia": 3.56441505737,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.364507,
+    "memory_kb": 3816
+,
+    {
+    "id": 624,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75259525298,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394514,
+    "memory_kb": 3816
+,
+    {
+    "id": 625,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62878489956,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37176,
+    "memory_kb": 3816
+,
+    {
+    "id": 626,
+    "n": 15,
+    "e": 87,
+    "energia": 3.08895111489,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389844,
+    "memory_kb": 3816
+,
+    {
+    "id": 627,
+    "n": 15,
+    "e": 87,
+    "energia": 3.83354351001,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.437785,
+    "memory_kb": 3816
+,
+    {
+    "id": 628,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81890027518,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.404402,
+    "memory_kb": 3816
+,
+    {
+    "id": 629,
+    "n": 15,
+    "e": 87,
+    "energia": 2.61483257605,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.345341,
+    "memory_kb": 3816
+,
+    {
+    "id": 630,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50373838408,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.403741,
+    "memory_kb": 3816
+,
+    {
+    "id": 631,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39499772067,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.465057,
+    "memory_kb": 3816
+,
+    {
+    "id": 632,
+    "n": 15,
+    "e": 87,
+    "energia": 4.26730787782,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.421784,
+    "memory_kb": 3816
+,
+    {
+    "id": 633,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62256616687,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.523165,
+    "memory_kb": 3816
+,
+    {
+    "id": 634,
+    "n": 15,
+    "e": 87,
+    "energia": 2.77508047452,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.553994,
+    "memory_kb": 3816
+,
+    {
+    "id": 635,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52214043308,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.567439,
+    "memory_kb": 3816
+,
+    {
+    "id": 636,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6203855375,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.55181,
+    "memory_kb": 3816
+,
+    {
+    "id": 637,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30860174665,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379986,
+    "memory_kb": 3816
+,
+    {
+    "id": 638,
+    "n": 15,
+    "e": 87,
+    "energia": 4.35502604575,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39252,
+    "memory_kb": 3816
+,
+    {
+    "id": 639,
+    "n": 15,
+    "e": 87,
+    "energia": 4.4799525845,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389924,
+    "memory_kb": 3816
+,
+    {
+    "id": 640,
+    "n": 15,
+    "e": 87,
+    "energia": 3.26071134867,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.32389,
+    "memory_kb": 3816
+,
+    {
+    "id": 641,
+    "n": 15,
+    "e": 87,
+    "energia": 3.64348509087,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370649,
+    "memory_kb": 3816
+,
+    {
+    "id": 642,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58277790324,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.352535,
+    "memory_kb": 3816
+,
+    {
+    "id": 643,
+    "n": 15,
+    "e": 87,
+    "energia": 3.89837965636,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393291,
+    "memory_kb": 3816
+,
+    {
+    "id": 644,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13171611533,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391818,
+    "memory_kb": 3816
+,
+    {
+    "id": 645,
+    "n": 15,
+    "e": 87,
+    "energia": 3.57698432378,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372582,
+    "memory_kb": 3816
+,
+    {
+    "id": 646,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05059200832,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396167,
+    "memory_kb": 3816
+,
+    {
+    "id": 647,
+    "n": 15,
+    "e": 87,
+    "energia": 4.30865356593,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.410474,
+    "memory_kb": 3816
+,
+    {
+    "id": 648,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07586183879,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.368534,
+    "memory_kb": 3816
+,
+    {
+    "id": 649,
+    "n": 15,
+    "e": 87,
+    "energia": 3.37941950757,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.366791,
+    "memory_kb": 3816
+,
+    {
+    "id": 650,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87867126578,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394834,
+    "memory_kb": 3816
+,
+    {
+    "id": 651,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02658168369,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.363746,
+    "memory_kb": 3816
+,
+    {
+    "id": 652,
+    "n": 15,
+    "e": 87,
+    "energia": 3.67173802755,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394694,
+    "memory_kb": 3816
+,
+    {
+    "id": 653,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75514793937,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391959,
+    "memory_kb": 3816
+,
+    {
+    "id": 654,
+    "n": 15,
+    "e": 87,
+    "energia": 2.34446357608,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.36609,
+    "memory_kb": 3816
+,
+    {
+    "id": 655,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41703742918,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.392058,
+    "memory_kb": 3816
+,
+    {
+    "id": 656,
+    "n": 15,
+    "e": 87,
+    "energia": 2.98611541876,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367512,
+    "memory_kb": 3816
+,
+    {
+    "id": 657,
+    "n": 15,
+    "e": 87,
+    "energia": 4.09263722908,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396227,
+    "memory_kb": 3816
+,
+    {
+    "id": 658,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50017259963,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372232,
+    "memory_kb": 3816
+,
+    {
+    "id": 659,
+    "n": 15,
+    "e": 87,
+    "energia": 4.05895582198,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.420012,
+    "memory_kb": 3816
+,
+    {
+    "id": 660,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47724601136,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400384,
+    "memory_kb": 3816
+,
+    {
+    "id": 661,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44145328533,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.320494,
+    "memory_kb": 3816
+,
+    {
+    "id": 662,
+    "n": 15,
+    "e": 87,
+    "energia": 4.15796914216,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391588,
+    "memory_kb": 3816
+,
+    {
+    "id": 663,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13463800956,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394533,
+    "memory_kb": 3816
+,
+    {
+    "id": 664,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39081052447,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390506,
+    "memory_kb": 3816
+,
+    {
+    "id": 665,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82881802141,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369195,
+    "memory_kb": 3816
+,
+    {
+    "id": 666,
+    "n": 15,
+    "e": 87,
+    "energia": 3.12741314715,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367983,
+    "memory_kb": 3816
+,
+    {
+    "id": 667,
+    "n": 15,
+    "e": 87,
+    "energia": 3.09706296789,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37647,
+    "memory_kb": 3816
+,
+    {
+    "id": 668,
+    "n": 15,
+    "e": 87,
+    "energia": 4.91561735979,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.469615,
+    "memory_kb": 3816
+,
+    {
+    "id": 669,
+    "n": 15,
+    "e": 87,
+    "energia": 3.331352864,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.415072,
+    "memory_kb": 3816
+,
+    {
+    "id": 670,
+    "n": 15,
+    "e": 87,
+    "energia": 3.55814669829,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.513598,
+    "memory_kb": 3816
+,
+    {
+    "id": 671,
+    "n": 15,
+    "e": 87,
+    "energia": 3.01465969886,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.473792,
+    "memory_kb": 3816
+,
+    {
+    "id": 672,
+    "n": 15,
+    "e": 87,
+    "energia": 4.71748759772,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.513237,
+    "memory_kb": 3816
+,
+    {
+    "id": 673,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17397521864,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.57312,
+    "memory_kb": 3816
+,
+    {
+    "id": 674,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47968083511,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.567269,
+    "memory_kb": 3816
+,
+    {
+    "id": 675,
+    "n": 15,
+    "e": 87,
+    "energia": 2.99883655613,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.55716,
+    "memory_kb": 3816
+,
+    {
+    "id": 676,
+    "n": 15,
+    "e": 87,
+    "energia": 3.58507487815,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.554675,
+    "memory_kb": 3816
+,
+    {
+    "id": 677,
+    "n": 15,
+    "e": 87,
+    "energia": 3.72665630646,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.510252,
+    "memory_kb": 3816
+,
+    {
+    "id": 678,
+    "n": 15,
+    "e": 87,
+    "energia": 3.68461603714,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.46671,
+    "memory_kb": 3816
+,
+    {
+    "id": 679,
+    "n": 15,
+    "e": 87,
+    "energia": 3.80468831513,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.445349,
+    "memory_kb": 3816
+,
+    {
+    "id": 680,
+    "n": 15,
+    "e": 87,
+    "energia": 2.83685858096,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369436,
+    "memory_kb": 3816
+,
+    {
+    "id": 681,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49290524371,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397138,
+    "memory_kb": 3816
+,
+    {
+    "id": 682,
+    "n": 15,
+    "e": 87,
+    "energia": 3.34824501276,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375498,
+    "memory_kb": 3816
+,
+    {
+    "id": 683,
+    "n": 15,
+    "e": 87,
+    "energia": 2.60132724601,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390456,
+    "memory_kb": 3816
+,
+    {
+    "id": 684,
+    "n": 15,
+    "e": 87,
+    "energia": 3.03060754747,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374025,
+    "memory_kb": 3816
+,
+    {
+    "id": 685,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8610510226,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.398811,
+    "memory_kb": 3816
+,
+    {
+    "id": 686,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79010554228,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388993,
+    "memory_kb": 3816
+,
+    {
+    "id": 687,
+    "n": 15,
+    "e": 87,
+    "energia": 3.9037132694,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396447,
+    "memory_kb": 3816
+,
+    {
+    "id": 688,
+    "n": 15,
+    "e": 87,
+    "energia": 4.12148420481,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389774,
+    "memory_kb": 3816
+,
+    {
+    "id": 689,
+    "n": 15,
+    "e": 87,
+    "energia": 3.81468629462,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396828,
+    "memory_kb": 3816
+,
+    {
+    "id": 690,
+    "n": 15,
+    "e": 87,
+    "energia": 2.91537053609,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.368584,
+    "memory_kb": 3816
+,
+    {
+    "id": 691,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45277626364,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39271,
+    "memory_kb": 3816
+,
+    {
+    "id": 692,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73023217857,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395705,
+    "memory_kb": 3816
+,
+    {
+    "id": 693,
+    "n": 15,
+    "e": 87,
+    "energia": 4.43881211167,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.417617,
+    "memory_kb": 3816
+,
+    {
+    "id": 694,
+    "n": 15,
+    "e": 87,
+    "energia": 4.3349439446,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396317,
+    "memory_kb": 3816
+,
+    {
+    "id": 695,
+    "n": 15,
+    "e": 87,
+    "energia": 3.1324783114,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38221,
+    "memory_kb": 3816
+,
+    {
+    "id": 696,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50874816608,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393531,
+    "memory_kb": 3816
+,
+    {
+    "id": 697,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17989574064,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396687,
+    "memory_kb": 3816
+,
+    {
+    "id": 698,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75281110539,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.367452,
+    "memory_kb": 3816
+,
+    {
+    "id": 699,
+    "n": 15,
+    "e": 87,
+    "energia": 4.29116692862,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395676,
+    "memory_kb": 3816
+,
+    {
+    "id": 700,
+    "n": 15,
+    "e": 87,
+    "energia": 4.03918759832,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394984,
+    "memory_kb": 3816
+,
+    {
+    "id": 701,
+    "n": 15,
+    "e": 87,
+    "energia": 3.96834845273,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39272,
+    "memory_kb": 3816
+,
+    {
+    "id": 702,
+    "n": 15,
+    "e": 87,
+    "energia": 3.01994876284,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.371781,
+    "memory_kb": 3816
+,
+    {
+    "id": 703,
+    "n": 15,
+    "e": 87,
+    "energia": 2.68055618304,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386268,
+    "memory_kb": 3816
+,
+    {
+    "id": 704,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13385564015,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370458,
+    "memory_kb": 3816
+,
+    {
+    "id": 705,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47768121485,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.44053,
+    "memory_kb": 3816
+,
+    {
+    "id": 706,
+    "n": 15,
+    "e": 87,
+    "energia": 2.46289049427,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.318581,
+    "memory_kb": 3816
+,
+    {
+    "id": 707,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44370776351,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.480115,
+    "memory_kb": 3816
+,
+    {
+    "id": 708,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89689713965,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.418198,
+    "memory_kb": 3816
+,
+    {
+    "id": 709,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76860306827,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.471809,
+    "memory_kb": 3816
+,
+    {
+    "id": 710,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87543797672,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.511644,
+    "memory_kb": 3816
+,
+    {
+    "id": 711,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6062111681,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.590673,
+    "memory_kb": 3816
+,
+    {
+    "id": 712,
+    "n": 15,
+    "e": 87,
+    "energia": 3.92108426022,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.579542,
+    "memory_kb": 3816
+,
+    {
+    "id": 713,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47048092341,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.590423,
+    "memory_kb": 3816
+,
+    {
+    "id": 714,
+    "n": 15,
+    "e": 87,
+    "energia": 3.85223925688,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.56243,
+    "memory_kb": 3816
+,
+    {
+    "id": 715,
+    "n": 15,
+    "e": 87,
+    "energia": 3.2815099708,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.468262,
+    "memory_kb": 3816
+,
+    {
+    "id": 716,
+    "n": 15,
+    "e": 87,
+    "energia": 2.78826923123,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.409231,
+    "memory_kb": 3816
+,
+    {
+    "id": 717,
+    "n": 15,
+    "e": 87,
+    "energia": 3.70041585597,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.426714,
+    "memory_kb": 3816
+,
+    {
+    "id": 718,
+    "n": 15,
+    "e": 87,
+    "energia": 4.33155943227,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.408069,
+    "memory_kb": 3816
+,
+    {
+    "id": 719,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62102098836,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.351132,
+    "memory_kb": 3816
+,
+    {
+    "id": 720,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31671041029,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.348246,
+    "memory_kb": 3816
+,
+    {
+    "id": 721,
+    "n": 15,
+    "e": 87,
+    "energia": 3.28158463242,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383994,
+    "memory_kb": 3896
+,
+    {
+    "id": 722,
+    "n": 15,
+    "e": 87,
+    "energia": 2.65394850771,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372712,
+    "memory_kb": 3896
+,
+    {
+    "id": 723,
+    "n": 15,
+    "e": 87,
+    "energia": 2.78571506185,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.324131,
+    "memory_kb": 3896
+,
+    {
+    "id": 724,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79095586024,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.429209,
+    "memory_kb": 3896
+,
+    {
+    "id": 725,
+    "n": 15,
+    "e": 87,
+    "energia": 3.5230656428,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395495,
+    "memory_kb": 3896
+,
+    {
+    "id": 726,
+    "n": 15,
+    "e": 87,
+    "energia": 3.86243356723,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.391818,
+    "memory_kb": 3896
+,
+    {
+    "id": 727,
+    "n": 15,
+    "e": 87,
+    "energia": 3.4433369557,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378293,
+    "memory_kb": 3896
+,
+    {
+    "id": 728,
+    "n": 15,
+    "e": 87,
+    "energia": 3.8088405689,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399022,
+    "memory_kb": 3896
+,
+    {
+    "id": 729,
+    "n": 15,
+    "e": 87,
+    "energia": 2.82476493609,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375337,
+    "memory_kb": 3896
+,
+    {
+    "id": 730,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6314090557,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393151,
+    "memory_kb": 3896
+,
+    {
+    "id": 731,
+    "n": 15,
+    "e": 87,
+    "energia": 3.40615791565,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390626,
+    "memory_kb": 3896
+,
+    {
+    "id": 732,
+    "n": 15,
+    "e": 87,
+    "energia": 3.21999564504,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374656,
+    "memory_kb": 3896
+,
+    {
+    "id": 733,
+    "n": 15,
+    "e": 87,
+    "energia": 3.57084113764,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369536,
+    "memory_kb": 3896
+,
+    {
+    "id": 734,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52193328431,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389604,
+    "memory_kb": 3896
+,
+    {
+    "id": 735,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75061179747,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399964,
+    "memory_kb": 3896
+,
+    {
+    "id": 736,
+    "n": 15,
+    "e": 87,
+    "energia": 3.863936217,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395625,
+    "memory_kb": 3896
+,
+    {
+    "id": 737,
+    "n": 15,
+    "e": 87,
+    "energia": 3.99542434316,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402919,
+    "memory_kb": 3896
+,
+    {
+    "id": 738,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41440718757,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372422,
+    "memory_kb": 3896
+,
+    {
+    "id": 739,
+    "n": 15,
+    "e": 87,
+    "energia": 2.83179858328,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.3291,
+    "memory_kb": 3896
+,
+    {
+    "id": 740,
+    "n": 15,
+    "e": 87,
+    "energia": 3.25121307294,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39848,
+    "memory_kb": 3896
+,
+    {
+    "id": 741,
+    "n": 15,
+    "e": 87,
+    "energia": 3.75783057847,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399813,
+    "memory_kb": 3896
+,
+    {
+    "id": 742,
+    "n": 15,
+    "e": 87,
+    "energia": 4.14464909315,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.40851,
+    "memory_kb": 3896
+,
+    {
+    "id": 743,
+    "n": 15,
+    "e": 87,
+    "energia": 2.99361983402,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395575,
+    "memory_kb": 3896
+,
+    {
+    "id": 744,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35537885478,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.398701,
+    "memory_kb": 3896
+,
+    {
+    "id": 745,
+    "n": 15,
+    "e": 87,
+    "energia": 4.11532187066,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.463453,
+    "memory_kb": 3896
+,
+    {
+    "id": 746,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39709349533,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377942,
+    "memory_kb": 3896
+,
+    {
+    "id": 747,
+    "n": 15,
+    "e": 87,
+    "energia": 1.88968939774,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.417547,
+    "memory_kb": 3896
+,
+    {
+    "id": 748,
+    "n": 15,
+    "e": 87,
+    "energia": 2.83961097537,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.511504,
+    "memory_kb": 3896
+,
+    {
+    "id": 749,
+    "n": 15,
+    "e": 87,
+    "energia": 3.61183159661,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.506665,
+    "memory_kb": 3896
+,
+    {
+    "id": 750,
+    "n": 15,
+    "e": 87,
+    "energia": 4.39858156011,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.532073,
+    "memory_kb": 3896
+,
+    {
+    "id": 751,
+    "n": 15,
+    "e": 87,
+    "energia": 3.04360268303,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.554655,
+    "memory_kb": 3896
+,
+    {
+    "id": 752,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7006179583,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.657448,
+    "memory_kb": 3896
+,
+    {
+    "id": 753,
+    "n": 15,
+    "e": 87,
+    "energia": 3.96055025584,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.457392,
+    "memory_kb": 3896
+,
+    {
+    "id": 754,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65148520185,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.410965,
+    "memory_kb": 3896
+,
+    {
+    "id": 755,
+    "n": 15,
+    "e": 87,
+    "energia": 3.64330207398,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372151,
+    "memory_kb": 3896
+,
+    {
+    "id": 756,
+    "n": 15,
+    "e": 87,
+    "energia": 3.2142796836,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.368945,
+    "memory_kb": 3896
+,
+    {
+    "id": 757,
+    "n": 15,
+    "e": 87,
+    "energia": 2.17825002767,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.330914,
+    "memory_kb": 3896
+,
+    {
+    "id": 758,
+    "n": 15,
+    "e": 87,
+    "energia": 3.54370579814,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394624,
+    "memory_kb": 3896
+,
+    {
+    "id": 759,
+    "n": 15,
+    "e": 87,
+    "energia": 3.83397878157,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.398301,
+    "memory_kb": 3896
+,
+    {
+    "id": 760,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6464798467,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376158,
+    "memory_kb": 3896
+,
+    {
+    "id": 761,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33873390463,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.371209,
+    "memory_kb": 3896
+,
+    {
+    "id": 762,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13935335008,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397659,
+    "memory_kb": 3896
+,
+    {
+    "id": 763,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30294171987,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.419149,
+    "memory_kb": 3896
+,
+    {
+    "id": 764,
+    "n": 15,
+    "e": 87,
+    "energia": 4.64854492033,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.404371,
+    "memory_kb": 3896
+,
+    {
+    "id": 765,
+    "n": 15,
+    "e": 87,
+    "energia": 3.86822638054,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401496,
+    "memory_kb": 3896
+,
+    {
+    "id": 766,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62058311592,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37125,
+    "memory_kb": 3896
+,
+    {
+    "id": 767,
+    "n": 15,
+    "e": 87,
+    "energia": 3.96922716071,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.398361,
+    "memory_kb": 3896
+,
+    {
+    "id": 768,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87726480553,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395084,
+    "memory_kb": 3896
+,
+    {
+    "id": 769,
+    "n": 15,
+    "e": 87,
+    "energia": 3.30344072584,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372312,
+    "memory_kb": 3896
+,
+    {
+    "id": 770,
+    "n": 15,
+    "e": 87,
+    "energia": 3.314670849,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37688,
+    "memory_kb": 3896
+,
+    {
+    "id": 771,
+    "n": 15,
+    "e": 87,
+    "energia": 3.71716111102,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370007,
+    "memory_kb": 3896
+,
+    {
+    "id": 772,
+    "n": 15,
+    "e": 87,
+    "energia": 4.15767599433,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.398541,
+    "memory_kb": 3896
+,
+    {
+    "id": 773,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89859254241,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369456,
+    "memory_kb": 3896
+,
+    {
+    "id": 774,
+    "n": 15,
+    "e": 87,
+    "energia": 3.26486686859,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393401,
+    "memory_kb": 3896
+,
+    {
+    "id": 775,
+    "n": 15,
+    "e": 87,
+    "energia": 3.90409997049,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.409211,
+    "memory_kb": 3896
+,
+    {
+    "id": 776,
+    "n": 15,
+    "e": 87,
+    "energia": 3.00753466654,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.423198,
+    "memory_kb": 3896
+,
+    {
+    "id": 777,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33932437808,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.412858,
+    "memory_kb": 3896
+,
+    {
+    "id": 778,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89587468622,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.325844,
+    "memory_kb": 3896
+,
+    {
+    "id": 779,
+    "n": 15,
+    "e": 87,
+    "energia": 3.60940176301,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.351372,
+    "memory_kb": 3896
+,
+    {
+    "id": 780,
+    "n": 15,
+    "e": 87,
+    "energia": 3.56922642585,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402578,
+    "memory_kb": 3896
+,
+    {
+    "id": 781,
+    "n": 15,
+    "e": 87,
+    "energia": 4.13060955599,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399312,
+    "memory_kb": 3896
+,
+    {
+    "id": 782,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02816325278,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378143,
+    "memory_kb": 3896
+,
+    {
+    "id": 783,
+    "n": 15,
+    "e": 87,
+    "energia": 3.5430571539,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395425,
+    "memory_kb": 3896
+,
+    {
+    "id": 784,
+    "n": 15,
+    "e": 87,
+    "energia": 3.19799140991,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.398351,
+    "memory_kb": 3896
+,
+    {
+    "id": 785,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31317779241,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.461019,
+    "memory_kb": 3896
+,
+    {
+    "id": 786,
+    "n": 15,
+    "e": 87,
+    "energia": 3.64222907657,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379165,
+    "memory_kb": 3896
+,
+    {
+    "id": 787,
+    "n": 15,
+    "e": 87,
+    "energia": 3.05215566314,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.416615,
+    "memory_kb": 3896
+,
+    {
+    "id": 788,
+    "n": 15,
+    "e": 87,
+    "energia": 3.96601145629,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.527363,
+    "memory_kb": 3896
+,
+    {
+    "id": 789,
+    "n": 15,
+    "e": 87,
+    "energia": 3.64524974114,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.518587,
+    "memory_kb": 3896
+,
+    {
+    "id": 790,
+    "n": 15,
+    "e": 87,
+    "energia": 3.48462886575,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.52521,
+    "memory_kb": 3896
+,
+    {
+    "id": 791,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6271746183,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.51467,
+    "memory_kb": 3896
+,
+    {
+    "id": 792,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52812230065,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.520361,
+    "memory_kb": 3896
+,
+    {
+    "id": 793,
+    "n": 15,
+    "e": 87,
+    "energia": 3.19851547697,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.532784,
+    "memory_kb": 3896
+,
+    {
+    "id": 794,
+    "n": 15,
+    "e": 87,
+    "energia": 2.66522828721,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.456801,
+    "memory_kb": 3896
+,
+    {
+    "id": 795,
+    "n": 15,
+    "e": 87,
+    "energia": 2.8721958293,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.436021,
+    "memory_kb": 3896
+,
+    {
+    "id": 796,
+    "n": 15,
+    "e": 87,
+    "energia": 3.5503398065,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.389413,
+    "memory_kb": 3896
+,
+    {
+    "id": 797,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52796647935,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402147,
+    "memory_kb": 3896
+,
+    {
+    "id": 798,
+    "n": 15,
+    "e": 87,
+    "energia": 3.93333405768,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.44555,
+    "memory_kb": 3896
+,
+    {
+    "id": 799,
+    "n": 15,
+    "e": 87,
+    "energia": 3.51410929363,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400896,
+    "memory_kb": 3896
+,
+    {
+    "id": 800,
+    "n": 15,
+    "e": 87,
+    "energia": 3.15307153089,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379354,
+    "memory_kb": 3896
+,
+    {
+    "id": 801,
+    "n": 15,
+    "e": 87,
+    "energia": 3.64150497714,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400795,
+    "memory_kb": 3896
+,
+    {
+    "id": 802,
+    "n": 15,
+    "e": 87,
+    "energia": 3.0242897994,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.376108,
+    "memory_kb": 3896
+,
+    {
+    "id": 803,
+    "n": 15,
+    "e": 87,
+    "energia": 3.69328277059,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.407458,
+    "memory_kb": 3896
+,
+    {
+    "id": 804,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94604470855,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393862,
+    "memory_kb": 3896
+,
+    {
+    "id": 805,
+    "n": 15,
+    "e": 87,
+    "energia": 4.22315694405,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400124,
+    "memory_kb": 3896
+,
+    {
+    "id": 806,
+    "n": 15,
+    "e": 87,
+    "energia": 3.66757078962,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395405,
+    "memory_kb": 3896
+,
+    {
+    "id": 807,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43466116182,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378413,
+    "memory_kb": 3896
+,
+    {
+    "id": 808,
+    "n": 15,
+    "e": 87,
+    "energia": 4.43249175432,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395705,
+    "memory_kb": 3896
+,
+    {
+    "id": 809,
+    "n": 15,
+    "e": 87,
+    "energia": 3.25705670333,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374365,
+    "memory_kb": 3896
+,
+    {
+    "id": 810,
+    "n": 15,
+    "e": 87,
+    "energia": 3.09752841079,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37703,
+    "memory_kb": 3896
+,
+    {
+    "id": 811,
+    "n": 15,
+    "e": 87,
+    "energia": 2.33449672586,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.35033,
+    "memory_kb": 3896
+,
+    {
+    "id": 812,
+    "n": 15,
+    "e": 87,
+    "energia": 2.75248659522,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.428999,
+    "memory_kb": 3896
+,
+    {
+    "id": 813,
+    "n": 15,
+    "e": 87,
+    "energia": 3.71388428476,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372281,
+    "memory_kb": 3896
+,
+    {
+    "id": 814,
+    "n": 15,
+    "e": 87,
+    "energia": 4.58253833763,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.406326,
+    "memory_kb": 3896
+,
+    {
+    "id": 815,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82798133731,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402629,
+    "memory_kb": 3896
+,
+    {
+    "id": 816,
+    "n": 15,
+    "e": 87,
+    "energia": 3.56794330925,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396397,
+    "memory_kb": 3896
+,
+    {
+    "id": 817,
+    "n": 15,
+    "e": 87,
+    "energia": 3.17578119058,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.382591,
+    "memory_kb": 3896
+,
+    {
+    "id": 818,
+    "n": 15,
+    "e": 87,
+    "energia": 3.452213342,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370858,
+    "memory_kb": 3896
+,
+    {
+    "id": 819,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39619973407,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396367,
+    "memory_kb": 3896
+,
+    {
+    "id": 820,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87039527675,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39799,
+    "memory_kb": 3896
+,
+    {
+    "id": 821,
+    "n": 15,
+    "e": 87,
+    "energia": 4.27949035138,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400114,
+    "memory_kb": 3896
+,
+    {
+    "id": 822,
+    "n": 15,
+    "e": 87,
+    "energia": 3.47976128333,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388593,
+    "memory_kb": 3896
+,
+    {
+    "id": 823,
+    "n": 15,
+    "e": 87,
+    "energia": 4.07067424123,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.461119,
+    "memory_kb": 3896
+,
+    {
+    "id": 824,
+    "n": 15,
+    "e": 87,
+    "energia": 3.25399647827,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.422035,
+    "memory_kb": 3896
+,
+    {
+    "id": 825,
+    "n": 15,
+    "e": 87,
+    "energia": 3.27354751119,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.489613,
+    "memory_kb": 3896
+,
+    {
+    "id": 826,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89064392377,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.491807,
+    "memory_kb": 3896
+,
+    {
+    "id": 827,
+    "n": 15,
+    "e": 87,
+    "energia": 3.03606020303,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.451641,
+    "memory_kb": 3896
+,
+    {
+    "id": 828,
+    "n": 15,
+    "e": 87,
+    "energia": 3.67377376244,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.535278,
+    "memory_kb": 3896
+,
+    {
+    "id": 829,
+    "n": 15,
+    "e": 87,
+    "energia": 4.68424971387,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.593238,
+    "memory_kb": 3896
+,
+    {
+    "id": 830,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16782838079,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.529267,
+    "memory_kb": 3896
+,
+    {
+    "id": 831,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82072763465,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.562941,
+    "memory_kb": 3896
+,
+    {
+    "id": 832,
+    "n": 15,
+    "e": 87,
+    "energia": 3.2216992347,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.4722,
+    "memory_kb": 3896
+,
+    {
+    "id": 833,
+    "n": 15,
+    "e": 87,
+    "energia": 3.83010704345,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.555256,
+    "memory_kb": 3896
+,
+    {
+    "id": 834,
+    "n": 15,
+    "e": 87,
+    "energia": 3.61075067451,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.409732,
+    "memory_kb": 3896
+,
+    {
+    "id": 835,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02539952921,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.349348,
+    "memory_kb": 3896
+,
+    {
+    "id": 836,
+    "n": 15,
+    "e": 87,
+    "energia": 2.85045175149,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.383523,
+    "memory_kb": 3896
+,
+    {
+    "id": 837,
+    "n": 15,
+    "e": 87,
+    "energia": 3.08938001136,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374856,
+    "memory_kb": 3896
+,
+    {
+    "id": 838,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7157041088,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375608,
+    "memory_kb": 3896
+,
+    {
+    "id": 839,
+    "n": 15,
+    "e": 87,
+    "energia": 3.76419308832,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.407007,
+    "memory_kb": 3896
+,
+    {
+    "id": 840,
+    "n": 15,
+    "e": 87,
+    "energia": 4.02741108445,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.4033,
+    "memory_kb": 3896
+,
+    {
+    "id": 841,
+    "n": 15,
+    "e": 87,
+    "energia": 2.24709419469,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.305565,
+    "memory_kb": 3896
+,
+    {
+    "id": 842,
+    "n": 15,
+    "e": 87,
+    "energia": 3.78554914081,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.403009,
+    "memory_kb": 3896
+,
+    {
+    "id": 843,
+    "n": 15,
+    "e": 87,
+    "energia": 4.10245312774,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396166,
+    "memory_kb": 3896
+,
+    {
+    "id": 844,
+    "n": 15,
+    "e": 87,
+    "energia": 2.92648157301,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379875,
+    "memory_kb": 3896
+,
+    {
+    "id": 845,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41044806557,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372512,
+    "memory_kb": 3896
+,
+    {
+    "id": 846,
+    "n": 15,
+    "e": 87,
+    "energia": 3.84266982514,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399001,
+    "memory_kb": 3896
+,
+    {
+    "id": 847,
+    "n": 15,
+    "e": 87,
+    "energia": 4.30643183501,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397428,
+    "memory_kb": 3896
+,
+    {
+    "id": 848,
+    "n": 15,
+    "e": 87,
+    "energia": 2.90272462681,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.352023,
+    "memory_kb": 3896
+,
+    {
+    "id": 849,
+    "n": 15,
+    "e": 87,
+    "energia": 3.98529546021,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402529,
+    "memory_kb": 3896
+,
+    {
+    "id": 850,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52119800676,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397088,
+    "memory_kb": 3896
+,
+    {
+    "id": 851,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33438198649,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394843,
+    "memory_kb": 3896
+,
+    {
+    "id": 852,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42031792156,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.454847,
+    "memory_kb": 3896
+,
+    {
+    "id": 853,
+    "n": 15,
+    "e": 87,
+    "energia": 2.85943631694,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.436182,
+    "memory_kb": 3896
+,
+    {
+    "id": 854,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73626959517,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.405694,
+    "memory_kb": 3896
+,
+    {
+    "id": 855,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07112577508,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.3818,
+    "memory_kb": 3896
+,
+    {
+    "id": 856,
+    "n": 15,
+    "e": 87,
+    "energia": 2.60308322018,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.370368,
+    "memory_kb": 3896
+,
+    {
+    "id": 857,
+    "n": 15,
+    "e": 87,
+    "energia": 3.04776897632,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399512,
+    "memory_kb": 3896
+,
+    {
+    "id": 858,
+    "n": 15,
+    "e": 87,
+    "energia": 3.82893411318,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395606,
+    "memory_kb": 3896
+,
+    {
+    "id": 859,
+    "n": 15,
+    "e": 87,
+    "energia": 4.4219241307,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.398381,
+    "memory_kb": 3896
+,
+    {
+    "id": 860,
+    "n": 15,
+    "e": 87,
+    "energia": 3.92644538261,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37673,
+    "memory_kb": 3896
+,
+    {
+    "id": 861,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65820807764,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.394844,
+    "memory_kb": 3896
+,
+    {
+    "id": 862,
+    "n": 15,
+    "e": 87,
+    "energia": 3.01693580269,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.343217,
+    "memory_kb": 3896
+,
+    {
+    "id": 863,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79254281463,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397048,
+    "memory_kb": 3896
+,
+    {
+    "id": 864,
+    "n": 15,
+    "e": 87,
+    "energia": 4.18093060041,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.465427,
+    "memory_kb": 3896
+,
+    {
+    "id": 865,
+    "n": 15,
+    "e": 87,
+    "energia": 4.16793814668,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.535659,
+    "memory_kb": 3896
+,
+    {
+    "id": 866,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6220592848,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.491126,
+    "memory_kb": 3896
+,
+    {
+    "id": 867,
+    "n": 15,
+    "e": 87,
+    "energia": 3.16820480468,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.552722,
+    "memory_kb": 3896
+,
+    {
+    "id": 868,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35220759489,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.603437,
+    "memory_kb": 3896
+,
+    {
+    "id": 869,
+    "n": 15,
+    "e": 87,
+    "energia": 4.14419601237,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.588308,
+    "memory_kb": 3896
+,
+    {
+    "id": 870,
+    "n": 15,
+    "e": 87,
+    "energia": 3.95162149714,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.527454,
+    "memory_kb": 3896
+,
+    {
+    "id": 871,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89730428325,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.535959,
+    "memory_kb": 3896
+,
+    {
+    "id": 872,
+    "n": 15,
+    "e": 87,
+    "energia": 3.87183311953,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.476538,
+    "memory_kb": 3896
+,
+    {
+    "id": 873,
+    "n": 15,
+    "e": 87,
+    "energia": 4.76272151604,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.419911,
+    "memory_kb": 3896
+,
+    {
+    "id": 874,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89935881705,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.390717,
+    "memory_kb": 3896
+,
+    {
+    "id": 875,
+    "n": 15,
+    "e": 87,
+    "energia": 2.76253372267,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.385898,
+    "memory_kb": 3896
+,
+    {
+    "id": 876,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49674856012,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400334,
+    "memory_kb": 3896
+,
+    {
+    "id": 877,
+    "n": 15,
+    "e": 87,
+    "energia": 3.74952956259,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39803,
+    "memory_kb": 3896
+,
+    {
+    "id": 878,
+    "n": 15,
+    "e": 87,
+    "energia": 2.39904864548,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.351542,
+    "memory_kb": 3896
+,
+    {
+    "id": 879,
+    "n": 15,
+    "e": 87,
+    "energia": 3.63830889795,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399082,
+    "memory_kb": 3896
+,
+    {
+    "id": 880,
+    "n": 15,
+    "e": 87,
+    "energia": 3.77928623149,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39819,
+    "memory_kb": 3896
+,
+    {
+    "id": 881,
+    "n": 15,
+    "e": 87,
+    "energia": 4.04413860371,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401827,
+    "memory_kb": 3896
+,
+    {
+    "id": 882,
+    "n": 15,
+    "e": 87,
+    "energia": 3.49599900958,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395365,
+    "memory_kb": 3896
+,
+    {
+    "id": 883,
+    "n": 15,
+    "e": 87,
+    "energia": 3.96185925274,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401005,
+    "memory_kb": 3896
+,
+    {
+    "id": 884,
+    "n": 15,
+    "e": 87,
+    "energia": 3.74391625547,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374585,
+    "memory_kb": 3896
+,
+    {
+    "id": 885,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44706050616,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.371971,
+    "memory_kb": 3896
+,
+    {
+    "id": 886,
+    "n": 15,
+    "e": 87,
+    "energia": 3.18994200175,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399102,
+    "memory_kb": 3896
+,
+    {
+    "id": 887,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42833351194,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397399,
+    "memory_kb": 3896
+,
+    {
+    "id": 888,
+    "n": 15,
+    "e": 87,
+    "energia": 3.05153385334,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.32901,
+    "memory_kb": 3896
+,
+    {
+    "id": 889,
+    "n": 15,
+    "e": 87,
+    "energia": 3.07871463227,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37152,
+    "memory_kb": 3896
+,
+    {
+    "id": 890,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17458339936,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.393412,
+    "memory_kb": 3896
+,
+    {
+    "id": 891,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33212819645,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.37652,
+    "memory_kb": 3896
+,
+    {
+    "id": 892,
+    "n": 15,
+    "e": 87,
+    "energia": 3.21535075126,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.350421,
+    "memory_kb": 3896
+,
+    {
+    "id": 893,
+    "n": 15,
+    "e": 87,
+    "energia": 3.41329426167,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.348036,
+    "memory_kb": 3896
+,
+    {
+    "id": 894,
+    "n": 15,
+    "e": 87,
+    "energia": 3.04918074607,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377391,
+    "memory_kb": 3896
+,
+    {
+    "id": 895,
+    "n": 15,
+    "e": 87,
+    "energia": 1.508168112,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.280318,
+    "memory_kb": 3896
+,
+    {
+    "id": 896,
+    "n": 15,
+    "e": 87,
+    "energia": 3.27225437591,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.373263,
+    "memory_kb": 3896
+,
+    {
+    "id": 897,
+    "n": 15,
+    "e": 87,
+    "energia": 3.61307747088,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.386969,
+    "memory_kb": 3896
+,
+    {
+    "id": 898,
+    "n": 15,
+    "e": 87,
+    "energia": 3.32427584086,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.349288,
+    "memory_kb": 3896
+,
+    {
+    "id": 899,
+    "n": 15,
+    "e": 87,
+    "energia": 3.34857689769,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.4038,
+    "memory_kb": 3896
+,
+    {
+    "id": 900,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52302309815,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401226,
+    "memory_kb": 3896
+,
+    {
+    "id": 901,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79173806074,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400465,
+    "memory_kb": 3896
+,
+    {
+    "id": 902,
+    "n": 15,
+    "e": 87,
+    "energia": 3.70249575464,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.418679,
+    "memory_kb": 3896
+,
+    {
+    "id": 903,
+    "n": 15,
+    "e": 87,
+    "energia": 2.66580307937,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.532723,
+    "memory_kb": 3896
+,
+    {
+    "id": 904,
+    "n": 15,
+    "e": 87,
+    "energia": 3.79847303731,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.518236,
+    "memory_kb": 3896
+,
+    {
+    "id": 905,
+    "n": 15,
+    "e": 87,
+    "energia": 3.59516881097,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.485194,
+    "memory_kb": 3896
+,
+    {
+    "id": 906,
+    "n": 15,
+    "e": 87,
+    "energia": 2.67953396848,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.513347,
+    "memory_kb": 3896
+,
+    {
+    "id": 907,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46340662131,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.540759,
+    "memory_kb": 3896
+,
+    {
+    "id": 908,
+    "n": 15,
+    "e": 87,
+    "energia": 3.1959352122,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.533144,
+    "memory_kb": 3896
+,
+    {
+    "id": 909,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7958827087,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.588679,
+    "memory_kb": 3896
+,
+    {
+    "id": 910,
+    "n": 15,
+    "e": 87,
+    "energia": 3.68981059891,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.488961,
+    "memory_kb": 3896
+,
+    {
+    "id": 911,
+    "n": 15,
+    "e": 87,
+    "energia": 2.39927205152,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381048,
+    "memory_kb": 3896
+,
+    {
+    "id": 912,
+    "n": 15,
+    "e": 87,
+    "energia": 2.97712443285,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.351422,
+    "memory_kb": 3896
+,
+    {
+    "id": 913,
+    "n": 15,
+    "e": 87,
+    "energia": 2.80919259117,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399914,
+    "memory_kb": 3896
+,
+    {
+    "id": 914,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65795756939,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378744,
+    "memory_kb": 3896
+,
+    {
+    "id": 915,
+    "n": 15,
+    "e": 87,
+    "energia": 4.41945416402,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397009,
+    "memory_kb": 3896
+,
+    {
+    "id": 916,
+    "n": 15,
+    "e": 87,
+    "energia": 3.99614267518,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401486,
+    "memory_kb": 3896
+,
+    {
+    "id": 917,
+    "n": 15,
+    "e": 87,
+    "energia": 3.23056097161,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401918,
+    "memory_kb": 3896
+,
+    {
+    "id": 918,
+    "n": 15,
+    "e": 87,
+    "energia": 4.00965987677,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39786,
+    "memory_kb": 3896
+,
+    {
+    "id": 919,
+    "n": 15,
+    "e": 87,
+    "energia": 3.0684706184,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.38206,
+    "memory_kb": 3896
+,
+    {
+    "id": 920,
+    "n": 15,
+    "e": 87,
+    "energia": 3.02808662582,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.369076,
+    "memory_kb": 3896
+,
+    {
+    "id": 921,
+    "n": 15,
+    "e": 87,
+    "energia": 3.9412635064,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397338,
+    "memory_kb": 3896
+,
+    {
+    "id": 922,
+    "n": 15,
+    "e": 87,
+    "energia": 3.6031067543,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399753,
+    "memory_kb": 3896
+,
+    {
+    "id": 923,
+    "n": 15,
+    "e": 87,
+    "energia": 2.13547156934,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.326285,
+    "memory_kb": 3896
+,
+    {
+    "id": 924,
+    "n": 15,
+    "e": 87,
+    "energia": 2.96736371382,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378043,
+    "memory_kb": 3896
+,
+    {
+    "id": 925,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31069949585,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.327817,
+    "memory_kb": 3896
+,
+    {
+    "id": 926,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52426298458,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396978,
+    "memory_kb": 3896
+,
+    {
+    "id": 927,
+    "n": 15,
+    "e": 87,
+    "energia": 4.24009263972,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401126,
+    "memory_kb": 3896
+,
+    {
+    "id": 928,
+    "n": 15,
+    "e": 87,
+    "energia": 3.36432894252,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396497,
+    "memory_kb": 3896
+,
+    {
+    "id": 929,
+    "n": 15,
+    "e": 87,
+    "energia": 2.95195982046,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381589,
+    "memory_kb": 3896
+,
+    {
+    "id": 930,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46058253988,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375267,
+    "memory_kb": 3896
+,
+    {
+    "id": 931,
+    "n": 15,
+    "e": 87,
+    "energia": 3.7590741463,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375978,
+    "memory_kb": 3896
+,
+    {
+    "id": 932,
+    "n": 15,
+    "e": 87,
+    "energia": 3.40078183917,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377341,
+    "memory_kb": 3896
+,
+    {
+    "id": 933,
+    "n": 15,
+    "e": 87,
+    "energia": 4.11007465399,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396657,
+    "memory_kb": 3896
+,
+    {
+    "id": 934,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50022952543,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39789,
+    "memory_kb": 3896
+,
+    {
+    "id": 935,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42863320143,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.381649,
+    "memory_kb": 3896
+,
+    {
+    "id": 936,
+    "n": 15,
+    "e": 87,
+    "energia": 3.61978656652,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39806,
+    "memory_kb": 3896
+,
+    {
+    "id": 937,
+    "n": 15,
+    "e": 87,
+    "energia": 3.54314467856,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.377922,
+    "memory_kb": 3896
+,
+    {
+    "id": 938,
+    "n": 15,
+    "e": 87,
+    "energia": 3.18707492947,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39798,
+    "memory_kb": 3896
+,
+    {
+    "id": 939,
+    "n": 15,
+    "e": 87,
+    "energia": 3.15138740281,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372071,
+    "memory_kb": 3896
+,
+    {
+    "id": 940,
+    "n": 15,
+    "e": 87,
+    "energia": 3.0057995178,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.333919,
+    "memory_kb": 3896
+,
+    {
+    "id": 941,
+    "n": 15,
+    "e": 87,
+    "energia": 3.15222346099,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.395766,
+    "memory_kb": 3896
+,
+    {
+    "id": 942,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46959199673,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.404703,
+    "memory_kb": 3896
+,
+    {
+    "id": 943,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33525468764,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.443676,
+    "memory_kb": 3896
+,
+    {
+    "id": 944,
+    "n": 15,
+    "e": 87,
+    "energia": 3.45027098818,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.533976,
+    "memory_kb": 3896
+,
+    {
+    "id": 945,
+    "n": 15,
+    "e": 87,
+    "energia": 3.51631182268,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.488431,
+    "memory_kb": 3896
+,
+    {
+    "id": 946,
+    "n": 15,
+    "e": 87,
+    "energia": 3.0472016743,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.488751,
+    "memory_kb": 3896
+,
+    {
+    "id": 947,
+    "n": 15,
+    "e": 87,
+    "energia": 3.90474738185,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.513497,
+    "memory_kb": 3896
+,
+    {
+    "id": 948,
+    "n": 15,
+    "e": 87,
+    "energia": 3.46357849466,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.527744,
+    "memory_kb": 3896
+,
+    {
+    "id": 949,
+    "n": 15,
+    "e": 87,
+    "energia": 2.78613765148,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.527654,
+    "memory_kb": 3896
+,
+    {
+    "id": 950,
+    "n": 15,
+    "e": 87,
+    "energia": 3.59336532802,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.508038,
+    "memory_kb": 3896
+,
+    {
+    "id": 951,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33234889956,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.406315,
+    "memory_kb": 3896
+,
+    {
+    "id": 952,
+    "n": 15,
+    "e": 87,
+    "energia": 3.08675005376,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.378894,
+    "memory_kb": 3896
+,
+    {
+    "id": 953,
+    "n": 15,
+    "e": 87,
+    "energia": 3.63842241904,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375557,
+    "memory_kb": 3896
+,
+    {
+    "id": 954,
+    "n": 15,
+    "e": 87,
+    "energia": 2.61648864372,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.353976,
+    "memory_kb": 3896
+,
+    {
+    "id": 955,
+    "n": 15,
+    "e": 87,
+    "energia": 3.393523181,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399914,
+    "memory_kb": 3896
+,
+    {
+    "id": 956,
+    "n": 15,
+    "e": 87,
+    "energia": 3.35098251592,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374235,
+    "memory_kb": 3896
+,
+    {
+    "id": 957,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10145703733,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399563,
+    "memory_kb": 3896
+,
+    {
+    "id": 958,
+    "n": 15,
+    "e": 87,
+    "energia": 2.88519320075,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.353977,
+    "memory_kb": 3896
+,
+    {
+    "id": 959,
+    "n": 15,
+    "e": 87,
+    "energia": 3.06883765313,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.372522,
+    "memory_kb": 3896
+,
+    {
+    "id": 960,
+    "n": 15,
+    "e": 87,
+    "energia": 3.68904003961,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379795,
+    "memory_kb": 3896
+,
+    {
+    "id": 961,
+    "n": 15,
+    "e": 87,
+    "energia": 4.03199561115,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.39828,
+    "memory_kb": 3896
+,
+    {
+    "id": 962,
+    "n": 15,
+    "e": 87,
+    "energia": 4.19152954377,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397379,
+    "memory_kb": 3896
+,
+    {
+    "id": 963,
+    "n": 15,
+    "e": 87,
+    "energia": 3.42444904677,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402609,
+    "memory_kb": 3896
+,
+    {
+    "id": 964,
+    "n": 15,
+    "e": 87,
+    "energia": 3.04754555156,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.396747,
+    "memory_kb": 3896
+,
+    {
+    "id": 965,
+    "n": 15,
+    "e": 87,
+    "energia": 3.56254095601,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400384,
+    "memory_kb": 3896
+,
+    {
+    "id": 966,
+    "n": 15,
+    "e": 87,
+    "energia": 2.89096987841,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.373263,
+    "memory_kb": 3896
+,
+    {
+    "id": 967,
+    "n": 15,
+    "e": 87,
+    "energia": 3.52813221805,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.375979,
+    "memory_kb": 3896
+,
+    {
+    "id": 968,
+    "n": 15,
+    "e": 87,
+    "energia": 3.84013303453,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402107,
+    "memory_kb": 3896
+,
+    {
+    "id": 969,
+    "n": 15,
+    "e": 87,
+    "energia": 3.10663161458,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.351573,
+    "memory_kb": 3896
+,
+    {
+    "id": 970,
+    "n": 15,
+    "e": 87,
+    "energia": 3.50620831223,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.379795,
+    "memory_kb": 3896
+,
+    {
+    "id": 971,
+    "n": 15,
+    "e": 87,
+    "energia": 3.31732472624,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.352353,
+    "memory_kb": 3896
+,
+    {
+    "id": 972,
+    "n": 15,
+    "e": 87,
+    "energia": 3.94602700095,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402679,
+    "memory_kb": 3896
+,
+    {
+    "id": 973,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65353585287,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402187,
+    "memory_kb": 3896
+,
+    {
+    "id": 974,
+    "n": 15,
+    "e": 87,
+    "energia": 3.9024755902,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.397909,
+    "memory_kb": 3896
+,
+    {
+    "id": 975,
+    "n": 15,
+    "e": 87,
+    "energia": 3.73887427234,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401306,
+    "memory_kb": 3896
+,
+    {
+    "id": 976,
+    "n": 15,
+    "e": 87,
+    "energia": 3.65832445737,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.374816,
+    "memory_kb": 3896
+,
+    {
+    "id": 977,
+    "n": 15,
+    "e": 87,
+    "energia": 4.19806327339,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400054,
+    "memory_kb": 3896
+,
+    {
+    "id": 978,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43656357437,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401085,
+    "memory_kb": 3896
+,
+    {
+    "id": 979,
+    "n": 15,
+    "e": 87,
+    "energia": 2.47104138482,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.354639,
+    "memory_kb": 3896
+,
+    {
+    "id": 980,
+    "n": 15,
+    "e": 87,
+    "energia": 2.33418702724,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.326866,
+    "memory_kb": 3896
+,
+    {
+    "id": 981,
+    "n": 15,
+    "e": 87,
+    "energia": 3.39163729969,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.402298,
+    "memory_kb": 3896
+,
+    {
+    "id": 982,
+    "n": 15,
+    "e": 87,
+    "energia": 3.44472100313,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399112,
+    "memory_kb": 3896
+,
+    {
+    "id": 983,
+    "n": 15,
+    "e": 87,
+    "energia": 3.63397610985,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.40358,
+    "memory_kb": 3896
+,
+    {
+    "id": 984,
+    "n": 15,
+    "e": 87,
+    "energia": 4.17721432771,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.492418,
+    "memory_kb": 3896
+,
+    {
+    "id": 985,
+    "n": 15,
+    "e": 87,
+    "energia": 4.35613080577,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.516674,
+    "memory_kb": 3896
+,
+    {
+    "id": 986,
+    "n": 15,
+    "e": 87,
+    "energia": 2.59780311777,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.524698,
+    "memory_kb": 3896
+,
+    {
+    "id": 987,
+    "n": 15,
+    "e": 87,
+    "energia": 3.92428677846,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.465628,
+    "memory_kb": 3896
+,
+    {
+    "id": 988,
+    "n": 15,
+    "e": 87,
+    "energia": 3.06192591783,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.5199,
+    "memory_kb": 3896
+,
+    {
+    "id": 989,
+    "n": 15,
+    "e": 87,
+    "energia": 3.33615859665,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.571076,
+    "memory_kb": 3896
+,
+    {
+    "id": 990,
+    "n": 15,
+    "e": 87,
+    "energia": 3.37259054059,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.53586,
+    "memory_kb": 3896
+,
+    {
+    "id": 991,
+    "n": 15,
+    "e": 87,
+    "energia": 3.25321456216,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.602425,
+    "memory_kb": 3896
+,
+    {
+    "id": 992,
+    "n": 15,
+    "e": 87,
+    "energia": 4.08481105391,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.458213,
+    "memory_kb": 3896
+,
+    {
+    "id": 993,
+    "n": 15,
+    "e": 87,
+    "energia": 4.12244588465,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.417557,
+    "memory_kb": 3896
+,
+    {
+    "id": 994,
+    "n": 15,
+    "e": 87,
+    "energia": 3.43555890332,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.401176,
+    "memory_kb": 3896
+,
+    {
+    "id": 995,
+    "n": 15,
+    "e": 87,
+    "energia": 3.62166507231,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.40867,
+    "memory_kb": 3896
+,
+    {
+    "id": 996,
+    "n": 15,
+    "e": 87,
+    "energia": 3.09441866877,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.399172,
+    "memory_kb": 3896
+,
+    {
+    "id": 997,
+    "n": 15,
+    "e": 87,
+    "energia": 3.88184059838,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.388682,
+    "memory_kb": 3896
+,
+    {
+    "id": 998,
+    "n": 15,
+    "e": 87,
+    "energia": 3.29792535511,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.400535,
+    "memory_kb": 3896
+,
+    {
+    "id": 999,
+    "n": 15,
+    "e": 87,
+    "energia": 3.20230582356,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.356942,
+    "memory_kb": 3896
+,
+    {
+    "id": 1000,
+    "n": 15,
+    "e": 87,
+    "energia": 4.62185842685,
+    "całkowity": 0,
+    "powtórzenia": 0,
+    "time_ms": 0.404011,
+    "memory_kb": 3896
+
+ ]
+ }
