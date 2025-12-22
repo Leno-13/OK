@@ -1,9 +1,12 @@
 #include <bits/stdc++.h>
 #include <string>
 #include <fstream>
+#include <map>
+#include <iostream>
 #include "sito5.h"
 using namespace std;
 
+map<string, int> result;
 struct Graph {
     int n;
     vector<vector<int>> A;
@@ -119,7 +122,7 @@ Graph SA(int n=15, int target_e=87){
 
     Graph curr = G;
     Graph best = curr;
-    double T = 1.0;
+    double T = 0.1;
     double decay = 0.995;
     double E = curr.score();
     double E_next;
@@ -142,25 +145,32 @@ Graph SA(int n=15, int target_e=87){
     return best;
 }
 
-void save(const Graph &g, double energy, int id){
+void save(const Graph &g, double energy, int id, map<string,int> &result){
     string g6 = g.graph6();
 
+    if(result.find(g6) == result.end()){
+        result[g6]=1;
+    }
+    else{
+        result[g6]++;
+    }
     ofstream out("results.txt", ios::app);
     out << "id " << id << " ";
     out << "n=" << g.n << " ";
     out << "e=" << g.edges() << " ";
     out << "całkowity=" << g.is_complete() << " ";
     out << "energia=" << energy << " ";
+    out << "powtórzenia=" << result[g6] << " ";
     out << "g6=" << g6 << "\n";
 }
 
 int main(){
     srand(time(NULL));
 
-    int n=6;
-    int e = 12;
-    const int  run = 1000;
-
+    int n=15;
+    int e = 87;
+    const int  run = 100000;
+    ofstream out("results.txt");
     for (int r = 1; r <= run; r++){
         Graph best = SA(n, e);
         double energy = best.score();
@@ -172,9 +182,9 @@ int main(){
             cout << "całkowity=" << best.is_complete() << " ";
             cout << "energia=" << energy << "\n";
 
-            save(best, energy, r);
+            save(best, energy, r, result);
         }
-        cout << "zakończono " << r << " z 1000\n";
+        cout << "zakończono " << r << " z " << run << "\n";
     }
     return 0;
 }
