@@ -27,13 +27,6 @@ long get_Memory() {
     return usage.ru_maxrss; // in KB
 }
 /**
- * @brief Stores the number of occurrences of each graph (in graph6 format).
- *
- * The key is the graph6 string representation of a graph,
- * and the value is how many times this graph has been found.
- */
-map<string, int> result;
-/**
  * @struct Graph
  * @brief Represents an undirected simple graph using matrix.
  */
@@ -242,7 +235,7 @@ Graph SA(int n=15, int target_e=87){
  *
  * @param run_data Vector of maps containing run metrics
  */
-void save_JSON(const vector<map<string,double>>& data){
+void save_JSON(const vector<map<string,double>>& data, const vector<string>& graphs){
     ofstream out("results.json");
     out << "{\n  \"results\": [\n";
     for(size_t i=0;i<data.size();i++){
@@ -253,7 +246,7 @@ void save_JSON(const vector<map<string,double>>& data){
         out << "    \"e\": " << d.at("edges") << ",\n";
         out << "    \"energia\": " << setprecision(12) << d.at("energy") << ",\n";
         out << "    \"całkowity\": " << d.at("complete") << ",\n";
-        out << "    \"powtórzenia\": " << d.at("rep") << ",\n";
+        out << "      \"graph6\": \"" << graphs[i] << "\",\n"; 
         out << "    \"time_ms\": " << d.at("time_ms") << ",\n";
         out << "    \"memory_kb\": " << d.at("memory_kb") << "\n";
         out << "    }";
@@ -278,10 +271,11 @@ void save_JSON(const vector<map<string,double>>& data){
 int main(){
     srand(time(NULL));
 
-    int n=15;
+    int n = 15;
     int e = 87;
-    const int  run = 1000;
+    const int  run = 100000;
     vector<map<string,double>> data;
+    vector<string> graphs;
 
     for (int r = 1; r <= run; r++){
         auto start = chrono::high_resolution_clock::now();
@@ -305,14 +299,14 @@ int main(){
             metrics["edges"] = best.edges();
             metrics["energy"] = energy;
             metrics["complete"] = best.is_complete();
-            metrics["rep"] = result[best.graph6()];
             metrics["time_ms"] = time_ms;
             metrics["memory_kb"] = memory_kb;
 
             data.push_back(metrics);
+            graphs.push_back(best.graph6());
         }
         cout << "zakończono " << r << " z " << run << "\n";
     }
-    save_JSON(data);
+    save_JSON(data, graphs);
     return 0;
 }
