@@ -120,7 +120,7 @@
           i--; j = i; h = a[j]; s = 0;
           for (k=L-2;k>=1;k--) { i--; g = a[i]; s += g*g; }
           i--;
-          if (s == 0) { e[L] = h; e2[L] = h*h; a[j] = 0.0; }
+          if (fabs(s) <= eps) { e[L] = h; e2[L] = h*h; a[j] = 0.0; }
            else
             {
               s += h*h; e2[L] = s; g = sqrt(s); if (h>=0.0) g=-g;
@@ -184,7 +184,7 @@
                    }
                   else w = t;
                }
-          } // while
+          } // whileS
           u = 0.5*(s+w); x[k] = u;
           long double diff = u - round(u);
           energy += fabsl(diff);

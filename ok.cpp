@@ -107,16 +107,28 @@ struct Graph {
         return g6;
     }
     /**
-     * @brief Check whether the graph is complete.
-     * @return true if the graph is complete, false otherwise
-     */
-    bool is_complete() const {
-        for(int i=0;i<n;i++)
-            for(int j=i+1;j<n;j++)
-                if(!A[i][j]){
-                    return false;
+     * @brief Check whether the graph is connected.
+     *
+     * Uses BFS to verify that all vertices are reachable
+     * from vertex 0.
+     *
+     * @return true if the graph is connected, false otherwise
+     */    
+    bool is_connected() const {
+        vector<int> vs(n,0);
+        queue<int> q;
+        vs[0]=1;
+        q.push(0);
+        while(!q.empty()){
+            int u=q.front(); q.pop();
+            for(int v=0;v<n;v++){
+                if(A[u][v] && !vs[v]){
+                vs[v]=1;
+                q.push(v);
                 }
-        return true;
+            }
+        }
+    return all_of(vs.begin(), vs.end(), [](int x){return x;});
     }
     /**
      * @brief Compute the spectral score (energy) of the graph.
@@ -148,17 +160,20 @@ struct Graph {
     Graph neighbor() const{
         Graph g = *this;
 
-        int u = rand()%n;
-        int v = rand()%n;
-        while(u == v){
-             v = rand()%n;
+        vector<pair<int,int>> present, absent;
+        for(int i=0;i<n;i++){
+            for(int j=i+1;j<n;j++){
+                if(g.A[i][j]) present.push_back({i,j});
+                else absent.push_back({i,j});
+            }
         }
-        if(g.get_edge(u,v)){
-            g.rm_edge(u,v);
-        }
-        else{
-            g.add_edge(u,v);
-        }
+        if(present.empty() || absent.empty()) return g;
+        auto[u1,v1]= present[rand() % present.size()];
+        auto[u2,v2]= absent[rand() % absent.size()]; 
+
+        g.rm_edge(u1,v1);
+        g.add_edge(u2,v2);
+
         return g;
     }
 };
@@ -208,16 +223,20 @@ Graph SA(int n=15, int target_e=87){
 
     Graph curr = G;
     Graph best = curr;
-    double T = 0.1;
+    double T = 1;
+    double Tmin = 1e-4;
     double decay = 0.995;
     double E = curr.score();
     double E_next;
     double E_best = E;
-    while (T > 1) {
-        Graph next = curr.neighbor();
-
+    int attempts;
+    while (T > Tmin) {
+        Graph next(n);
+        attempts = 0;
+        do {
+            next = curr.neighbor();
+        }   while(!next.is_connected() && attempts<=100);
         E_next = next.score();
-
         if(P(E, E_next, T)) {
             curr = next;
             E = E_next;
@@ -235,6 +254,7 @@ Graph SA(int n=15, int target_e=87){
  *
  * @param run_data Vector of maps containing run metrics
  */
+ /**
 void save_JSON(const vector<map<string,double>>& data, const vector<string>& graphs){
     ofstream out("results.json");
     out << "{\n  \"results\": [\n";
@@ -260,6 +280,7 @@ void save_JSON(const vector<map<string,double>>& data, const vector<string>& gra
     out << " ]\n";
     out << " }\n";
 }
+*/
 /**
  * @brief main function.
  *
@@ -268,45 +289,61 @@ void save_JSON(const vector<map<string,double>>& data, const vector<string>& gra
  *
  * @return Exit status
  */
-int main(){
+int main(int argc, char **argv){
     srand(time(NULL));
 
-    int n = 15;
-    int e = 87;
-    const int  run = 100000;
-    vector<map<string,double>> data;
-    vector<string> graphs;
+    int n = atoi(argv[1]);
+    int e = atoi(argv[2]);
+    const int  run = atoi(argv[3]);
 
-    for (int r = 1; r <= run; r++){
-        auto start = chrono::high_resolution_clock::now();
+    auto start = chrono::high_resolution_clock::now();
+    double global_best = numeric_limits<double>::infinity();
+    vector<Graph> graphs;
 
+    for (int r = 0; r < run; r++){
         Graph best = SA(n, e);
         double energy = best.score();
-        auto end = chrono::high_resolution_clock::now();
-        double time_ms = chrono::duration<double, milli>(end-start).count();
-        long memory_kb = get_Memory();
-
-        if (energy < 1e11){
-            cout << "id " << r << " ";
-            cout << "n=" << best.n << " ";
-            cout << "e=" << best.edges() << " ";
-            cout << "całkowity=" << best.is_complete() << " ";
-            cout << "energia=" << energy << "\n";
-
-            map<string,double> metrics;
-            metrics["id"] = r;
-            metrics["n"] = n;
-            metrics["edges"] = best.edges();
-            metrics["energy"] = energy;
-            metrics["complete"] = best.is_complete();
-            metrics["time_ms"] = time_ms;
-            metrics["memory_kb"] = memory_kb;
-
-            data.push_back(metrics);
-            graphs.push_back(best.graph6());
+        cout << "best: " << global_best <<";\nRun: " << (r+1) << "/" << run << ";\n energy: " << energy << ";\n" << flush;
+        if(energy < global_best - 1e-4){
+            global_best = energy;
+            graphs.clear();
+            graphs.push_back(best);
         }
-        cout << "zakończono " << r << " z " << run << "\n";
+        else if(fabs(energy - global_best) < 1e-4){
+            graphs.push_back(best);
+        }
     }
-    save_JSON(data, graphs);
+    auto end = chrono::high_resolution_clock::now();
+    double time_s = chrono::duration<double>(end-start).count();
+
+    ofstream g6("best.g6");
+    for(auto &g: graphs){
+        g6 << g.graph6() << "\n";
+    }
+    g6.close();
+
+    ofstream out("results.json");
+    out << "{\n  \"results\": [\n";
+    out << "    {\n";
+    out << "    \"n\": " << n << ",\n";
+    out << "    \"e\": " << e << ",\n";
+    out << "    \"rund\": " << run << ",\n";
+    out << "    \"energia\": " << setprecision(16) << global_best << ",\n"; 
+    out << "    \"time_s\": " << time_s << ",\n";
+    out << "    \"memory_kb\": " << get_Memory() << ",\n";
+    out << "    \"graphs\": [\n";
+    for(size_t i=0; i<graphs.size(); i++){
+        out << "        {\"graph6\": \" " << graphs[i].graph6() << " \" }";
+        if(i+1<graphs.size()){
+            out << ",";
+        }
+        out << "\n";
+    }
+    out << "    ]\n";
+    out << "    }\n";
+    out << " ]\n";
+    out << " }\n";
+    out.close();
+
     return 0;
 }
