@@ -16,6 +16,7 @@ extern "C" {
     @return energy
     */
 long double eigensymmatrix(char *BUFOR);
+long double eigensymmatrix_vals(char *BUFOR, long double *vals, int *n_out);
 
 #ifdef __cplusplus
 }

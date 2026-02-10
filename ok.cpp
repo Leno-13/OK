@@ -144,9 +144,22 @@ struct Graph {
         char buffer[1024];
         strncpy(buffer, g6.c_str(), sizeof(buffer));
         buffer[sizeof(buffer)-1] = '\0';
+        long double vals[20];
+        int nn;
+        long double e = eigensymmatrix_vals(buffer, vals, &nn);
 
-        long double e = eigensymmatrix(buffer);
+        return (double)e;
+    }
 
+    double spectrum(vector<long double> &eigval) const{
+        string g6 = graph6();
+        char buffer[1024];
+        strncpy(buffer, g6.c_str(), sizeof(buffer));
+        buffer[sizeof(buffer)-1] = '\0';
+        long double vals[20];
+        int nn;
+        long double e = eigensymmatrix_vals(buffer, vals, &nn);
+        eigval.assign(vals, vals + nn);
         return (double)e;
     }
     /**
@@ -175,6 +188,22 @@ struct Graph {
         g.add_edge(u2,v2);
 
         return g;
+    }
+
+    void save_dot(const string &fname) const{
+        ofstream out(fname);
+        out << "graph G {\n";
+        for(int i=0;i<n;i++){
+            out << " " << i << ";\n";
+        }
+        for(int i=0;i<n;i++){
+            for(int j=i+1;j<n;j++){
+                if(A[i][j]){
+                    out << " " << i << " -- " << j << ";\n";
+                }
+            }
+        }
+        out << "}\n";
     }
 };
 /**
@@ -207,7 +236,7 @@ bool P(double E, double E_next, double T){
  * @param target_e Target number of edges
  * @return Best graph found
  */
-Graph SA(int n=15, int target_e=87){
+Graph SA(int n, int target_e){
     Graph G(n);
 
     for(int i=1;i<n;i++){
@@ -316,33 +345,43 @@ int main(int argc, char **argv){
     auto end = chrono::high_resolution_clock::now();
     double time_s = chrono::duration<double>(end-start).count();
 
-    ofstream g6("best.g6");
-    for(auto &g: graphs){
-        g6 << g.graph6() << "\n";
-    }
-    g6.close();
-
     ofstream out("results.json");
-    out << "{\n  \"results\": [\n";
-    out << "    {\n";
-    out << "    \"n\": " << n << ",\n";
-    out << "    \"e\": " << e << ",\n";
-    out << "    \"rund\": " << run << ",\n";
-    out << "    \"energia\": " << setprecision(16) << global_best << ",\n"; 
-    out << "    \"time_s\": " << time_s << ",\n";
-    out << "    \"memory_kb\": " << get_Memory() << ",\n";
-    out << "    \"graphs\": [\n";
-    for(size_t i=0; i<graphs.size(); i++){
-        out << "        {\"graph6\": \" " << graphs[i].graph6() << " \" }";
-        if(i+1<graphs.size()){
-            out << ",";
+    out << "{\n";
+    out << "  \"n\": " << n << ",\n";
+    out << "  \"e\": " << e << ",\n";
+    out << "  \"runs\": " << run << ",\n";
+    out << "  \"best_energy\": " << setprecision(16) << global_best << ",\n";
+    out << "  \"graphs\": [\n";
+
+    for(size_t i=0;i<graphs.size();i++){
+        vector<long double> eig;
+        graphs[i].spectrum(eig);
+
+        cout << "\nGraph " << i << " spectrum:\n";
+        for(auto v: eig){
+            bool integral = fabsl(v - round(v)) < 1e-6;
+            cout << "  " << v << (integral ? " *" : "") << "\n";
         }
+
+        graphs[i].save_dot("graph_" + to_string(i) + ".dot");
+
+        out << "    {\n";
+        out << "      \"graph6\": \"" << graphs[i].graph6() << "\",\n";
+        out << "      \"eigenvalues\": [";
+        for(size_t j=0;j<eig.size();j++){
+            out << setprecision(16) << eig[j];
+            if(j+1<eig.size()) out << ", ";
+        }
+        out << "]\n";
+        out << "    }";
+        if(i+1<graphs.size()) out << ",";
         out << "\n";
     }
-    out << "    ]\n";
-    out << "    }\n";
-    out << " ]\n";
-    out << " }\n";
+
+    out << "  ],\n";
+    out << "  \"time_s\": " << time_s << ",\n";
+    out << "  \"memory_kb\": " << get_Memory() << "\n";
+    out << "}\n";
     out.close();
 
     return 0;
