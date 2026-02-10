@@ -74,7 +74,7 @@
     @param BUFOR - łańcuch tekstowy kodujący graf w formacie graph6 
     @return energy
     */
-    long double eigensymmatrix(char * BUFOR)
+    long double eigensymmatrix_vals(char* BUFOR, long double *vals, int *n_out)
     {
       int i,j,k,k3,k4,L,L1,z;
       long double /* lambda, */ eps,g,h,ma,mn,norm,s,t,u,w;
@@ -185,7 +185,9 @@
                   else w = t;
                }
           } // whileS
-          u = 0.5*(s+w); x[k] = u;
+          u = 0.5*(s+w); 
+          x[k] = u;
+          vals[k-1] = u;
           long double diff = u - round(u);
           energy += fabsl(diff);
     	  //if  (!(( ceil(u) - u  < 10e-5 ) || ( u - floor(u) < 10e-5 ))) { return 0; };
@@ -193,63 +195,8 @@
       } 
       return energy;
     }
-    /** 
-    @brief Main function: 
-    * <a href="https://en.cppreference.com/w/cpp/language/main_function">main()</a> 
-    @param argc
-    @param argv
-    @return <a href="https://en.cppreference.com/w/c/program/EXIT_status">EXIT_SUCCESS or EXIT_FAILURE</a>
-    
-    int main(int argc, char *argv[])
-    {
-     
-    #ifdef _OPENMP
-      //double start; 
-      //double end;
-      int t = 1;
-      char ** bufory = NULL;
-     
-      if (argc > 1)  t = atoi(argv[1]);
-      //start = omp_get_wtime(); 
-       bufory = (char **)malloc(t*sizeof(char *));
-          //printf("%d\n",t);
-       for (int i=0;i<t;i++) bufory[i]=(char*)malloc(BUFSIZE);
-     
-      char * res = NULL;
-      int graphs = 0;
-      int i;
-      int gid;
-     
-     do {  
-        for (graphs=0;graphs<t;graphs++) {if (fgets(bufory[graphs],BUFSIZE,stdin)==NULL) break;}
-        #pragma omp parallel default(none) shared(bufory,graphs) private(gid)
-        {
-           //#pragma omp for schedule(dynamic,1)
-           //#pragma omp for schedule(static,1000)
-           #pragma omp for 
-    	for (gid = 0;gid < graphs;gid++)
-    	   if (eigensymmatrix(bufory[gid])) {
-                 // #pragma omp critical 
-       	     printf("%s",bufory[gid]);
-            }		
-        }
-     } while(graphs==t);	
-     
-     for (int i=0;i<t;i++) free(bufory[i]);
-     free(bufory);
-     //end = omp_get_wtime(); 
-      //fprintf(stderr,"| Czas(OpenMP): | %f[sec] |\n",end - start);
-    #else
-      char BUFOR[BUFSIZE];
-      // printf("KMAX:%d\n",NMAX*(NMAX-1)/2);
-      //clock_t start,stop;
-      //start = clock(); 
-      while (fgets(BUFOR,BUFSIZE,stdin)) { 
-       if (eigensymmatrix(BUFOR)) printf("%s",BUFOR);         
-      } // while
-      //stop  = clock(); 
-      //fprintf(stderr,"| Czas: | %f[sec] |\n",(float)(stop-start)/CLOCKS_PER_SEC);
-    #endif 
-      return EXIT_SUCCESS;
+    long double eigensymmatrix(char * BUFOR){
+      long double vals[NMAX];
+      int n;
+      return eigensymmatrix_vals(BUFOR, vals, &n);
     }
-*/

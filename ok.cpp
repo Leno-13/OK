@@ -253,7 +253,7 @@ Graph SA(int n, int target_e){
     Graph curr = G;
     Graph best = curr;
     double T = 1;
-    double Tmin = 1e-4;
+    double Tmin = 1e-8;
     double decay = 0.995;
     double E = curr.score();
     double E_next;
@@ -344,7 +344,11 @@ int main(int argc, char **argv){
     }
     auto end = chrono::high_resolution_clock::now();
     double time_s = chrono::duration<double>(end-start).count();
-
+    ofstream g6out("best.g6");
+    for (auto &g : graphs) {
+        g6out << g.graph6() << "\n";
+    }
+    g6out.close();
     ofstream out("results.json");
     out << "{\n";
     out << "  \"n\": " << n << ",\n";
